@@ -37,9 +37,9 @@ export function FAQ() {
         </h2>
       </div>
 
-      <Accordion defaultValue={["item-1"]} className="w-full">
+      <Accordion defaultValue={["item-1"]} className="w-full space-y-4">
         {FAQS.map((faq, index) => (
-          <AccordionItem key={index} value={`item-${index}`} className="border-border/40">
+          <AccordionItem key={index} value={`item-${index}`} className="border-border/40 bg-card/50 rounded-3xl overflow-hidden px-6">
             <AccordionTrigger className="font-serif text-xl md:text-2xl text-left hover:text-primary transition-colors py-6">
               {faq.question}
             </AccordionTrigger>

@@ -181,3 +181,11 @@
     letter-spacing: var(--tracking-normal);
   }
 }
+
+@layer utilities {
+  /* Continuous curvature (squircle). Adds corner-shape on top of any
+     border-radius class; browsers without support keep the plain radius. */
+  .squircle {
+    corner-shape: superellipse(4);
+  }
+}

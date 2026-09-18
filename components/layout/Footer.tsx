@@ -1,79 +1,94 @@
 import * as React from "react";
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, MessageCircle, Mail } from "lucide-react";
 import { ZonaeraNama } from "@/components/ui/zonaera-nama";
+import { CONTACT_INFO } from "@/lib/constants";
 
 export function Footer() {
   return (
-    <footer className="bg-secondary text-secondary-foreground rounded-t-[2.5rem] md:rounded-t-[4rem] pt-20 overflow-hidden relative border-t border-border/40">
-      <div className="container mx-auto px-6 max-w-360">
-
-        {/* Top Grid Section */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-8 mb-10 md:mb-22">
-
+    <footer className="bg-secondary text-secondary-foreground rounded-t-[2.5rem] md:rounded-t-[4rem] pt-16 sm:pt-20 overflow-hidden relative border-t border-border/40">
+      <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-12 gap-10 md:gap-8 mb-10 md:mb-22">
           {/* Main Intro (Col 1-5) */}
-          <div className="md:col-span-5 pr-0 md:pr-12">
-            <h2 className="font-serif text-xl md:text-3xl lg:text-5xl leading-[1.1] font-medium mb-6 max-w-md text-muted">
-            Let&apos;s Build Something Exceptional Together.
+          <div className="sm:col-span-2 md:col-span-5">
+            <h2 className="font-serif text-2xl sm:text-3xl lg:text-5xl leading-[1.15] font-medium mb-6 max-w-md text-muted">
+              Solusi Digital &amp; Web Engineering Terpercaya.
             </h2>
             <p className="font-sans text-muted-foreground text-sm md:text-base max-w-sm leading-relaxed">
-              Whether you&apos;re launching a new business, scaling your digital presence, or transforming an idea into reality, ZONAERA is here to create impactful websites and applications that drive your growth. Get in touch to discuss your next project.
+              Baik Anda ingin meluncurkan sistem bisnis baru, mengembangkan aplikasi enterprise, atau membutuhkan asistensi &amp; pembuatan website akademik/skripsi — ZONAERA siap merealisasikannya.
             </p>
           </div>
 
-          {/* Explore Links (Col 6-7) */}
-          <div className="md:col-span-2">
-            <h3 className="font-serif text-xl md:text-2xl mb-6 text-muted">Explore</h3>
-            <ul className="flex flex-col gap-4">
-              {['Services', 'Portfolio', 'Process', 'Pricing'].map((item) => (
-                <li key={item}>
+          {/* Explore Links */}
+          <div>
+            <h3 className="font-serif text-lg md:text-2xl mb-5 md:mb-6 text-muted">Layanan</h3>
+            <ul className="flex flex-col gap-1 md:gap-4 -mx-2 md:mx-0">
+              {[
+                { label: "Layanan Bisnis", href: "#services-bisnis" },
+                { label: "Layanan Akademik", href: "#services-akademik" },
+                { label: "Portofolio", href: "#portfolio" },
+                { label: "Harga", href: "#pricing" },
+                { label: "Proses", href: "#process" },
+              ].map((item) => (
+                <li key={item.label}>
                   <Link
-                    href={`#${item.toLowerCase()}`}
-                    className="font-sans text-muted-foreground hover:text-primary transition-colors text-sm md:text-base"
+                    href={item.href}
+                    className="font-sans text-muted-foreground hover:text-primary transition-colors text-sm md:text-base inline-flex items-center min-h-11 md:min-h-0 px-2 md:px-0 rounded-full hover:bg-foreground/5 md:hover:bg-none"
                   >
-                    {item}
+                    {item.label}
                   </Link>
                 </li>
               ))}
             </ul>
           </div>
 
-          {/* Social / Contact (Col 8-9) */}
-          <div className="md:col-span-2">
-            <h3 className="font-serif text-xl md:text-2xl mb-6 text-muted">Say hello!</h3>
-            <ul className="flex flex-col gap-4">
-              {['Instagram', 'Github', 'Linkedin', 'Email'].map((item) => (
-                <li key={item}>
-                  <Link
-                    href="#"
-                    className="font-sans text-muted-foreground hover:text-primary transition-colors text-sm md:text-base"
-                  >
-                    {item}
-                  </Link>
-                </li>
-              ))}
+          {/* Contact */}
+          <div>
+            <h3 className="font-serif text-lg md:text-2xl mb-5 md:mb-6 text-muted">Kontak</h3>
+            <ul className="flex flex-col gap-1 md:gap-4 -mx-2 md:mx-0">
+              <li>
+                <a
+                  href={CONTACT_INFO.whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-sans text-muted-foreground hover:text-primary transition-colors text-sm md:text-base flex items-center gap-2 min-h-11 md:min-h-0 px-2 md:px-0 rounded-lg md:rounded-none hover:bg-foreground/5 md:hover:bg-none"
+                >
+                  <MessageCircle className="w-4 h-4 shrink-0" />
+                  WhatsApp Admin
+                </a>
+              </li>
+              <li>
+                <a
+                  href={`mailto:${CONTACT_INFO.email}`}
+                  className="font-sans text-muted-foreground hover:text-primary transition-colors text-sm md:text-base flex items-center gap-2 min-h-11 md:min-h-0 px-2 md:px-0 rounded-lg md:rounded-none hover:bg-foreground/5 md:hover:bg-none"
+                >
+                  <Mail className="w-4 h-4 shrink-0" />
+                  {CONTACT_INFO.email}
+                </a>
+              </li>
             </ul>
           </div>
 
-          {/* CTA (Col 10-12) */}
-          <div className="md:col-span-3">
-            <h3 className="font-serif text-xl md:text-2xl mb-6 text-muted">Got an idea?</h3>
-            <Link
-              href="#contact"
-              className="group flex items-center gap-3 font-sans text-muted-foreground hover:text-primary transition-colors text-sm md:text-base w-fit"
+          {/* CTA */}
+          <div className="sm:col-span-2 md:col-span-3">
+            <h3 className="font-serif text-lg md:text-2xl mb-5 md:mb-6 text-muted">Punya Proyek?</h3>
+            <a
+              href={CONTACT_INFO.whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex items-center gap-3 font-sans text-muted-foreground hover:text-primary transition-colors text-sm md:text-base w-fit min-h-11 md:min-h-0"
             >
-              Let&apos;s work together
-              <span className="flex items-center justify-center w-8 h-8 rounded-full bg-foreground text-background group-hover:bg-primary transition-colors">
+              Konsultasi Sekarang
+              <span className="flex items-center justify-center w-9 h-9 rounded-full bg-foreground text-background group-hover:bg-primary transition-colors">
                 <ArrowUpRight className="w-4 h-4" />
               </span>
-            </Link>
+            </a>
           </div>
-
         </div>
       </div>
 
       {/* Massive Brand Name Bottom */}
-      <div className="w-full flex justify-center items-end mt-auto px-4">
+      <div className="w-full flex justify-center items-end mt-auto px-2">
         <div className="font-sans font-black text-[25vw] leading-[0.7] tracking-tighter text-muted text-center w-full flex justify-center">
           <ZonaeraNama className="w-full h-auto max-w-360" />
         </div>

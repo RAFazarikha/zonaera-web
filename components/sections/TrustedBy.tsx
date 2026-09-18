@@ -13,7 +13,7 @@ const LOGOS = [
 export function TrustedBy() {
   return (
     <section className="container mx-auto px-6 max-w-360">
-      <div className="flex flex-col items-center gap-8 border-y border-border/40 py-12">
+      <div className="flex flex-col items-center gap-8 border-y border-border/40 py-8 md:py-12 rounded-[40px]">
         <p className="font-sans text-xs font-bold tracking-[0.1em] uppercase text-muted-foreground">
           Trusted by Market Leaders
         </p>
@@ -24,7 +24,7 @@ export function TrustedBy() {
             return (
               <div
                 key={logo.id}
-                className="flex items-center gap-2 grayscale transition-all duration-300 hover:grayscale-0 hover:opacity-100 cursor-pointer"
+                className="flex items-center gap-2 grayscale transition-all duration-300 hover:grayscale-0 hover:opacity-100 cursor-pointer p-3 rounded-2xl hover:bg-foreground/5"
               >
                 <Icon className="w-8 h-8 text-foreground" strokeWidth={1.5} />
                 <span className="font-serif font-semibold text-xl hidden sm:block">

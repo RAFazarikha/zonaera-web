@@ -43,7 +43,7 @@ export function Testimonials() {
         {TESTIMONIALS.map((item) => (
           <Card
             key={item.id}
-            className="bg-card border-border/40 rounded-3xl shadow-[0_4px_20px_rgba(17,17,17,0.02)]"
+            className="bg-card border-border/40 rounded-3xl sm:rounded-[32px] squircle shadow-[0_4px_20px_rgba(17,17,17,0.02)]"
           >
             <CardContent className="p-8 md:p-10 flex flex-col justify-between h-full gap-8">
               <div>
@@ -58,7 +58,7 @@ export function Testimonials() {
               </div>
 
               <div className="flex items-center gap-4 border-t border-border/40 pt-6">
-                <Avatar className="h-10 w-10">
+                <Avatar className="h-10 w-10 rounded-full">
                   <AvatarImage src="" alt={item.name} />
                   <AvatarFallback className="font-sans text-xs font-bold bg-muted text-muted-foreground">
                     {item.initials}
