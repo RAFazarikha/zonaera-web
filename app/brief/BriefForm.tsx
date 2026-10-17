@@ -1,0 +1,98 @@
+"use client";
+
+import { useActionState, useState } from "react";
+import { MessageCircle } from "lucide-react";
+import { submitBrief, type BriefState } from "./actions";
+import { PLANS, type Segment } from "@/lib/plans";
+
+const field =
+  "w-full rounded-2xl border border-border bg-background px-4 py-3 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary";
+const label = "flex flex-col gap-2 text-sm font-medium";
+
+export function BriefForm({ segmen, paket }: { segmen: Segment; paket: string }) {
+  const [state, action, pending] = useActionState<BriefState, FormData>(submitBrief, {});
+  const [seg, setSeg] = useState<Segment>(segmen);
+  const [ts] = useState(() => String(Date.now()));
+
+  if (state.waUrl) {
+    return (
+      <div className="rounded-3xl border border-border/40 bg-card p-8 flex flex-col gap-4" role="status">
+        <h2 className="font-serif text-2xl">Brief diterima</h2>
+        <p className="text-sm text-muted-foreground">
+          {state.sent
+            ? "Terima kasih, brief Anda sudah kami terima."
+            : "Brief belum tersimpan di sistem kami. Kirim lewat WhatsApp agar tidak hilang."}{" "}
+          Lanjutkan ke WhatsApp untuk diskusi lebih lanjut.
+        </p>
+        <a
+          href={state.waUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-primary-foreground h-12 px-8 uppercase text-xs font-bold tracking-[0.1em]"
+        >
+          <MessageCircle className="w-4 h-4" /> Lanjut ke WhatsApp
+        </a>
+      </div>
+    );
+  }
+
+  return (
+    <form action={action} className="flex flex-col gap-5">
+      <input type="hidden" name="ts" value={ts} />
+      {/* Honeypot: disembunyikan dari pengguna, bot biasanya mengisi */}
+      <div aria-hidden="true" className="absolute -left-[9999px]">
+        <label>
+          Website
+          <input type="text" name="website" tabIndex={-1} autoComplete="off" />
+        </label>
+      </div>
+
+      <label className={label}>
+        Nama
+        <input name="nama" required minLength={2} maxLength={80} autoComplete="name" className={field} />
+      </label>
+      <label className={label}>
+        Nomor WhatsApp
+        <input name="wa" required type="tel" inputMode="tel" placeholder="0812xxxxxxx" autoComplete="tel" className={field} />
+      </label>
+      <label className={label}>
+        Segmen
+        <select name="segmen" value={seg} onChange={(e) => setSeg(e.target.value as Segment)} className={field}>
+          <option value="bisnis">Bisnis</option>
+          <option value="akademik">Akademik / Mahasiswa</option>
+        </select>
+      </label>
+      <label className={label}>
+        Paket
+        <select key={seg} name="paket" defaultValue={seg === segmen ? paket : ""} className={field}>
+          <option value="">Belum tahu / konsultasi dulu</option>
+          {PLANS[seg].map((p) => (
+            <option key={p.id} value={p.id}>{p.name}</option>
+          ))}
+        </select>
+      </label>
+      <label className={label}>
+        Kebutuhan
+        <textarea name="deskripsi" required minLength={20} maxLength={2000} rows={5} className={field} />
+      </label>
+      <label className={label}>
+        Deadline (opsional)
+        <input name="deadline" maxLength={60} placeholder="mis. 2 minggu lagi" className={field} />
+      </label>
+      <label className={label}>
+        Budget (opsional)
+        <input name="budget" maxLength={60} placeholder="mis. Rp 5 juta" className={field} />
+      </label>
+
+      {state.error && <p role="alert" className="text-sm text-red-600">{state.error}</p>}
+
+      <button
+        type="submit"
+        disabled={pending}
+        className="rounded-full bg-primary text-primary-foreground h-12 uppercase text-xs font-bold tracking-[0.1em] disabled:opacity-60"
+      >
+        {pending ? "Mengirim..." : "Kirim Brief"}
+      </button>
+    </form>
+  );
+}
