@@ -9,7 +9,7 @@ export function Hero() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Kiri: Tipografi dan Copywriting */}
           <div className="lg:col-span-12 flex flex-col justify-center max-w-3xl">
-            <div className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-4 py-2 text-xs font-bold text-primary mb-6 w-fit">
+            <div className="inline-flex items-center gap-2 rounded-full bg-brand px-4 py-2 text-xs font-bold text-primary-foreground mb-6 w-fit">
               <Sparkles className="w-4 h-4" />
               Jasa Web untuk Bisnis & Mahasiswa
             </div>
