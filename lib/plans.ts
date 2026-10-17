@@ -16,10 +16,10 @@ export const ACADEMIC_PLANS: Plan[] = [
     name: "Paket Task & Mini Project",
     price: "Mulai dari Rp 75.000",
     period: " / tugas",
-    description: "Untuk tugas kuliah, praktikum, atau mini project. Cepat, rapi, dan revisi terjamin.",
+    description: "Untuk tugas kuliah, praktikum, atau mini project. Cepat dan rapi, dengan maksimal 5 kali revisi.",
     features: [
       "Kode bersih & terdokumentasi",
-      "Revisi gratis hingga puas",
+      "Maksimal 5 kali revisi",
       "Estimasi waktu cepat (1-3 hari)",
       "Asistensi singkat via chat",
     ],
@@ -27,7 +27,7 @@ export const ACADEMIC_PLANS: Plan[] = [
   },
   {
     id: "skripsi",
-    name: "Paket Skripsi & Tugas Akhir Full",
+    name: "Pendampingan Teknis Skripsi",
     price: "Mulai dari Rp 1.200.000",
     period: " / proyek",
     description: "Sistem lengkap — dari riset hingga deployment. Termasuk arsitektur DB, dokumentasi, & asistensi koding.",
@@ -37,8 +37,9 @@ export const ACADEMIC_PLANS: Plan[] = [
       "Implementasi full-stack (Next.js / Laravel)",
       "Dokumentasi alur, kode, & user guide",
       "Sesi asistensi koding hingga sidang",
+      "Maksimal 5 kali revisi",
     ],
-    waText: "Halo ZONAERA, saya tertarik dengan Paket Skripsi & Tugas Akhir. Boleh konsultasi?",
+    waText: "Halo ZONAERA, saya tertarik dengan Pendampingan Teknis Skripsi. Boleh konsultasi?",
   },
 ];
 
