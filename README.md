@@ -22,19 +22,14 @@ Salin ke `.env.local` (dev) atau env server (produksi). Tanpanya form tetap jala
 | `TELEGRAM_CHAT_ID` | Chat ID penerima notifikasi brief |
 
 ## Deploy (VPS)
-Server Action butuh Node, jadi tidak bisa static export.
+Server Action butuh Node, jadi tidak bisa static export. Berkas siap pakai ada di `deploy/`.
 ```bash
-bun install --frozen-lockfile
-bun run build
-bun run start        # jalankan di balik Nginx/Caddy, kelola dengan pm2 atau systemd
+bun install --frozen-lockfile && bun run build
+sudo cp deploy/zonaera.service /etc/systemd/system/ && sudo systemctl enable --now zonaera
+sudo cp deploy/nginx.conf /etc/nginx/conf.d/zonaera.conf   # lalu: certbot --nginx -d zonaera.dev
+sudo mkdir -p /etc/zonaera && sudo cp deploy/.env.example /etc/zonaera/env   # isi token Telegram
 ```
-
-### Rate limit (Nginx)
-Server Action mengirim POST ke `/brief`; batasi di Nginx:
-```nginx
-limit_req_zone $binary_remote_addr zone=brief:1m rate=5r/m;
-location = /brief { limit_req zone=brief burst=5 nodelay; proxy_pass http://127.0.0.1:3000; }
-```
+Rate limit `/brief` (5 req/menit/IP) sudah ada di `deploy/nginx.conf`. Sesuaikan `User`/`WorkingDirectory` di service.
 
 ## Data
 - Paket & harga: `lib/plans.ts`
