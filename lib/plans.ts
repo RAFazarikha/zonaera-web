@@ -73,6 +73,34 @@ export const BUSINESS_PLANS: Plan[] = [
     ],
     waText: "Halo ZONAERA, saya tertarik dengan Custom ERP & Integrasi AI. Boleh konsultasi?",
   },
+  {
+    id: "hosting-subdomain",
+    name: "Hosting Subdomain",
+    price: "Rp 750.000",
+    period: " / tahun",
+    description: "Website Anda online di klien.zonaera.dev, siap pakai tanpa urus server.",
+    features: [
+      "Hosting & SSL",
+      "Backup mingguan",
+      "Setup sekali bayar Rp 250.000",
+      "Maintenance opsional Rp 150.000 / bulan",
+    ],
+    waText: "Halo ZONAERA, saya tertarik dengan paket Hosting Subdomain. Boleh konsultasi?",
+  },
+  {
+    id: "hosting-domain",
+    name: "Hosting Domain Custom",
+    price: "Rp 750.000",
+    period: " / tahun + domain",
+    description: "Pakai domain sendiri (.com, .id, dll). Domain dibeli atas nama Anda.",
+    features: [
+      "Hosting, SSL & backup mingguan",
+      "Biaya domain sesuai registrar + 20% biaya pengelolaan",
+      "Setup sekali bayar Rp 250.000",
+      "Maintenance opsional Rp 150.000 / bulan",
+    ],
+    waText: "Halo ZONAERA, saya tertarik dengan paket Hosting Domain Custom. Boleh konsultasi?",
+  },
 ];
 
 export const PLANS: Record<Segment, Plan[]> = {
