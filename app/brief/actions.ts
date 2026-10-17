@@ -19,7 +19,7 @@ export async function submitBrief(_prev: BriefState, formData: FormData): Promis
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           chat_id: chat,
-          text: `📝 Brief baru\n${briefSummary(data)}\nWA: ${data.wa}`,
+          text: `WA: ${data.wa}\n📝 Brief baru\n${briefSummary(data)}`,
         }),
         signal: AbortSignal.timeout(8000),
       });

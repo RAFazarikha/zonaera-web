@@ -25,7 +25,7 @@ export function parseBrief(f: FormData, now = Date.now()): { error: string } | {
   }
 
   const segmen = str(f, "segmen") as Segment;
-  if (!(segmen in PLANS)) return { error: "Segmen tidak valid." };
+  if (!Object.hasOwn(PLANS, segmen)) return { error: "Segmen tidak valid." };
   const paket = str(f, "paket");
   if (paket && !PLANS[segmen].some((p) => p.id === paket)) return { error: "Paket tidak valid." };
 

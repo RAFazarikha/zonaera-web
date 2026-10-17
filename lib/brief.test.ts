@@ -22,3 +22,6 @@ test("ts hilang ditolak", () => expect("error" in parseBrief(form({ ts: "" }), N
 test("paket asing ditolak", () => expect("error" in parseBrief(form({ paket: "x" }), NOW)).toBe(true));
 test("WA tidak valid ditolak", () => expect("error" in parseBrief(form({ wa: "123" }), NOW)).toBe(true));
 test("deskripsi pendek ditolak", () => expect("error" in parseBrief(form({ deskripsi: "halo" }), NOW)).toBe(true));
+test("segmen prototype ditolak", () => {
+  for (const s of ["constructor", "toString", "__proto__"]) expect("error" in parseBrief(form({ segmen: s, paket: "" }), NOW)).toBe(true);
+});

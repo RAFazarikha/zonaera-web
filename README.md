@@ -29,6 +29,13 @@ bun run build
 bun run start        # jalankan di balik Nginx/Caddy, kelola dengan pm2 atau systemd
 ```
 
+### Rate limit (Nginx)
+Server Action mengirim POST ke `/brief`; batasi di Nginx:
+```nginx
+limit_req_zone $binary_remote_addr zone=brief:1m rate=5r/m;
+location = /brief { limit_req zone=brief burst=5 nodelay; proxy_pass http://127.0.0.1:3000; }
+```
+
 ## Data
 - Paket & harga: `lib/plans.ts`
 - Nomor WA & helper `waLink`: `lib/constants.ts`
