@@ -47,7 +47,7 @@ export function TechStack() {
                   <Badge
                     key={tech}
                     variant="secondary"
-                    className="font-sans font-normal text-xs px-3 py-1 bg-secondary/50 text-secondary-foreground hover:bg-secondary transition-colors"
+                    className="font-sans font-normal text-xs px-3 py-1 bg-secondary text-secondary-foreground hover:bg-secondary transition-colors"
                   >
                     {tech}
                   </Badge>
