@@ -1,6 +1,6 @@
 export const CONTACT_INFO = {
   whatsappNumber: "6285179836336",
-  email: "contact@zonaera.com", // TODO: konfirmasi domain email (zonaera.dev?)
+  email: "halo@zonaera.dev"
 };
 
 export const waLink = (text: string) =>
