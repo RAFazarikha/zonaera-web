@@ -23,9 +23,24 @@ const jetbrains = JetBrains_Mono({
   display: 'swap',
 });
 
+const SITE_DESC = "Jasa pembuatan website dan sistem untuk bisnis (company profile, ERP, otomasi AI) serta pendampingan teknis website tugas dan skripsi untuk mahasiswa.";
+
 export const metadata: Metadata = {
-  title: "ZONAERA | Premium Digital Agency",
-  description: "Redefining the digital landscape through luxury design and architectural precision.",
+  metadataBase: new URL("https://zonaera.dev"),
+  title: { default: "ZONAERA | Jasa Web untuk Bisnis & Mahasiswa", template: "%s | ZONAERA" },
+  description: SITE_DESC,
+  openGraph: { siteName: "ZONAERA", locale: "id_ID", type: "website", url: "/" },
+  icons: { icon: "/zonaera-logo.svg" },
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  name: "ZONAERA",
+  url: "https://zonaera.dev",
+  description: SITE_DESC,
+  areaServed: "ID",
+  availableLanguage: "id",
 };
 
 export default function RootLayout({
@@ -38,6 +53,10 @@ export default function RootLayout({
       <body
         className={`${manrope.variable} ${bodoni.variable} ${jetbrains.variable} font-sans antialiased bg-background text-foreground min-h-screen flex flex-col`}
       >
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+        />
         <ThemeProvider
           attribute="class"
           defaultTheme="system"

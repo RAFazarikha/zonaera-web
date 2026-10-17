@@ -12,10 +12,10 @@ export function Footer() {
           {/* Main Intro (Col 1-5) */}
           <div className="sm:col-span-2 md:col-span-5">
             <h2 className="font-serif text-2xl sm:text-3xl lg:text-5xl leading-[1.15] font-medium mb-6 max-w-md text-muted">
-              Solusi Digital &amp; Web Engineering Terpercaya.
+              Solusi Web untuk Bisnis &amp; Mahasiswa.
             </h2>
             <p className="font-sans text-muted-foreground text-sm md:text-base max-w-sm leading-relaxed">
-              Baik Anda ingin meluncurkan sistem bisnis baru, mengembangkan aplikasi enterprise, atau membutuhkan asistensi &amp; pembuatan website akademik/skripsi — ZONAERA siap merealisasikannya.
+              Meluncurkan sistem bisnis baru atau butuh pendampingan website tugas dan skripsi? ZONAERA siap membantu.
             </p>
           </div>
 
@@ -24,11 +24,10 @@ export function Footer() {
             <h3 className="font-serif text-lg md:text-2xl mb-5 md:mb-6 text-muted">Layanan</h3>
             <ul className="flex flex-col gap-1 md:gap-4 -mx-2 md:mx-0">
               {[
-                { label: "Layanan Bisnis", href: "#services-bisnis" },
-                { label: "Layanan Akademik", href: "#services-akademik" },
-                { label: "Portofolio", href: "#portfolio" },
-                { label: "Harga", href: "#pricing" },
-                { label: "Proses", href: "#process" },
+                { label: "Layanan Bisnis", href: "/bisnis" },
+                { label: "Layanan Akademik", href: "/akademik" },
+                { label: "Portofolio", href: "/bisnis#portfolio" },
+                { label: "Isi Brief", href: "/brief" },
               ].map((item) => (
                 <li key={item.label}>
                   <Link

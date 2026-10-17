@@ -12,11 +12,11 @@ export function CTA() {
         </div>
 
         <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-[72px] font-medium leading-[1.15] tracking-tight text-foreground max-w-3xl mb-6">
-          Siap Membangun Sistem Bisnis atau Menyelesaikan Proyek Web Anda?
+          Siap Memulai Proyek Web Anda?
         </h2>
 
         <p className="font-sans text-muted-foreground text-base md:text-lg lg:text-xl max-w-xl mb-10 md:mb-12">
-          Hubungi tim kami sekarang. Bebas konsultasi, privasi aman, dan pengerjaan tergaransi.
+          Konsultasi awal gratis. Ceritakan kebutuhan Anda lewat WhatsApp atau isi brief.
         </p>
 
         <a
@@ -26,7 +26,7 @@ export function CTA() {
           className="w-full sm:w-auto inline-flex items-center justify-center gap-3 rounded-full bg-primary text-primary-foreground hover:bg-primary/90 h-14 px-10 uppercase text-sm font-bold tracking-[0.1em] transition-colors shadow-sm"
         >
           <MessageCircle className="w-5 h-5" />
-          Konsultasi Gratis Via WhatsApp
+          Konsultasi via WhatsApp
         </a>
       </div>
     </section>

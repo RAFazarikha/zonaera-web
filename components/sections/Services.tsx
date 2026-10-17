@@ -1,5 +1,5 @@
 import * as React from "react";
-import { Check, GraduationCap, Briefcase } from "lucide-react";
+import { GraduationCap, Briefcase } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 
@@ -12,26 +12,26 @@ const SERVICES_DATA: {
   description: string;
   icon: React.ComponentType<{ strokeWidth?: number; className?: string }>;
 }[] = [
-  // Enterprise & Bisnis
+  // Bisnis
   {
     id: "erp",
     category: "bisnis",
-    title: "Custom ERP & Management System",
+    title: "ERP & Sistem Manajemen Kustom",
     description: "Sistem inventaris, payroll, dan dashboard operasional yang dibangun khusus sesuai alur kerja bisnis Anda.",
     icon: Briefcase,
   },
   {
     id: "landing",
     category: "bisnis",
-    title: "Company Profile & High-Conversion Landing Page",
-    description: "Desain ultra-modern, SEO-optimized, dan performa tinggi untuk mengubah pengunjung menjadi pelanggan.",
+    title: "Company Profile & Landing Page",
+    description: "Desain modern, SEO dasar, dan performa cepat agar pengunjung menjadi pelanggan.",
     icon: Briefcase,
   },
   {
     id: "ai",
     category: "bisnis",
-    title: "AI Bot & Workflow Automation",
-    description: "Integrasi ChatGPT/LLM, WhatsApp Automation, dan koneksi API internal untuk mempercepat operasional.",
+    title: "Bot AI & Otomasi Alur Kerja",
+    description: "Integrasi LLM, otomasi WhatsApp, dan koneksi API internal untuk mempercepat operasional.",
     icon: Briefcase,
   },
   // Akademik & Mahasiswa
@@ -45,7 +45,7 @@ const SERVICES_DATA: {
   {
     id: "fullstack",
     category: "akademik",
-    title: "Full-Stack Web Development & Bug Fixing",
+    title: "Pengembangan Web Full-Stack & Perbaikan Bug",
     description: "Refactoring kode, migrasi database, perbaikan bug, dan optimasi performa untuk proyek web Anda.",
     icon: GraduationCap,
   },
@@ -61,8 +61,8 @@ const SERVICES_DATA: {
 const CATEGORY_META: Record<ServiceCategory, { id: string; label: string; badge: string }> = {
   bisnis: {
     id: "services-bisnis",
-    label: "Solusi Enterprise & Bisnis",
-    badge: "Enterprise & Bisnis",
+    label: "Solusi Bisnis",
+    badge: "Bisnis",
   },
   akademik: {
     id: "services-akademik",
@@ -112,23 +112,25 @@ function ServiceGrid({ category }: { category: ServiceCategory }) {
   );
 }
 
-export function Services() {
+export function Services({ segment }: { segment: ServiceCategory }) {
+  const isBisnis = segment === "bisnis";
   return (
     <section id="services" className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 scroll-mt-32">
-      <div className="mb-12 md:mb-16"
-      >
-        <span className="inline-block font-sans text-xs font-bold tracking-[0.1em] uppercase text-primary mb-4"
-        >Our Expertise</span>
-        <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-[48px] font-medium leading-[1.1] tracking-tight text-foreground max-w-2xl"
-        >Dua Mesin, Satu Standar Kualitas.</h2>
-        <p className="font-sans text-muted-foreground leading-relaxed text-sm md:text-base max-w-xl mt-6"
-        >ZONAERA melayani dua segmen dengan standar engineering yang sama tinggi:
-          solusi digital skala enterprise untuk bisnis, dan pendampingan web akademik
-          untuk mahasiswa — keduanya dengan kode rapi dan hasil tergaransi.</p>
+      <div className="mb-12 md:mb-16">
+        <span className="inline-block font-sans text-xs font-bold tracking-[0.1em] uppercase text-primary mb-4">
+          Layanan
+        </span>
+        <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-[48px] font-medium leading-[1.1] tracking-tight text-foreground max-w-2xl">
+          {isBisnis ? "Sistem Digital untuk Bisnis Anda." : "Pendampingan Web untuk Tugas dan Skripsi."}
+        </h1>
+        <p className="font-sans text-muted-foreground leading-relaxed text-sm md:text-base max-w-xl mt-6">
+          {isBisnis
+            ? "Dari company profile sampai ERP kustom dan otomasi AI, dikerjakan dengan kode rapi dan mudah dirawat."
+            : "Bantuan pembuatan web, perbaikan bug, dan pendampingan teknis dengan kode rapi, lengkap dengan dokumentasi."}
+        </p>
       </div>
 
-      <ServiceGrid category="bisnis" />
-      <ServiceGrid category="akademik" />
+      <ServiceGrid category={segment} />
     </section>
   );
 }

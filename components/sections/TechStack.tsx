@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 const TECH_CATEGORIES = [
   {
     category: "Frontend & UI",
-    items: ["Next.js 15", "React 19", "Tailwind CSS", "Figma", "TypeScript"],
+    items: ["Next.js", "React 19", "Tailwind CSS", "Figma", "TypeScript"],
   },
   {
     category: "Backend & Core",
@@ -26,13 +26,13 @@ export function TechStack() {
       <div className="flex flex-col lg:flex-row gap-12 lg:gap-24">
         <div className="lg:w-1/3">
           <span className="inline-block font-sans text-xs font-bold tracking-[0.1em] uppercase text-primary mb-4">
-            Infrastructure
+            Teknologi
           </span>
           <h2 className="font-serif text-4xl font-medium leading-[1.1] tracking-tight text-foreground mb-6">
-            Engineered for <br className="hidden lg:block" /> Scale.
+            Teknologi yang <br className="hidden lg:block" /> Teruji.
           </h2>
           <p className="font-sans text-muted-foreground text-sm leading-relaxed">
-            Built on a foundation of 4 years of rigorous full-stack engineering, our technology choices prioritize performance, security, and long-term maintainability.
+            Pilihan teknologi kami mengutamakan performa, keamanan, dan kemudahan perawatan jangka panjang.
           </p>
         </div>
 

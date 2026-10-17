@@ -5,22 +5,22 @@ import { ShieldCheck, Layers, Clock } from "lucide-react";
 const ADVANTAGES = [
   {
     id: "accuracy",
-    title: "Clean Code & High Architecture Standards",
+    title: "Kode Rapi & Arsitektur Modern",
     description: "Arsitektur modern Next.js/Laravel, bebas bug, dan mudah di-maintain untuk jangka panjang.",
     icon: Layers,
     imageClass: "bg-gradient-to-br from-stone-200 to-stone-300 dark:from-stone-800 dark:to-stone-900",
   },
   {
     id: "tech",
-    title: "Dual Expertise (Bisnis & Akademik)",
-    description: "Paham standar industri skala enterprise sekaligus metodologi riset/komputasi akademik yang presisi.",
+    title: "Paham Bisnis dan Akademik",
+    description: "Pengalaman membangun sistem untuk perusahaan, ditambah pemahaman kebutuhan tugas dan skripsi.",
     icon: ShieldCheck,
     imageClass: "bg-gradient-to-tr from-primary/10 to-stone-200 dark:from-primary/20 dark:to-stone-800",
   },
   {
     id: "strategy",
-    title: "Kerahasiaan & Garansi Tepat Waktu",
-    description: "Jaminan privasi data 100% dan pengerjaan tepat sesuai target deadline yang telah disepakati.",
+    title: "Kerahasiaan & Komitmen Tenggat",
+    description: "Data Anda dijaga kerahasiaannya dan pengerjaan mengikuti tenggat yang disepakati di awal.",
     icon: Clock,
     imageClass: "bg-gradient-to-bl from-stone-300 to-stone-100 dark:from-stone-700 dark:to-stone-900",
   },
@@ -32,17 +32,16 @@ export function WhyUs() {
       <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12 md:mb-20">
         <div className="max-w-2xl">
           <span className="inline-block font-sans text-xs font-bold tracking-[0.1em] uppercase text-primary mb-4">
-            The ZONAERA Advantage
+            Kenapa ZONAERA
           </span>
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-[48px] font-medium leading-[1.1] tracking-tight text-foreground">
-            Crafting digital experiences with surgical precision.
+            Dibangun dengan teliti, dirawat dengan mudah.
           </h2>
         </div>
 
         <div className="max-w-md">
           <p className="font-sans text-muted-foreground leading-relaxed text-sm md:text-base border-l border-primary/30 pl-6">
-            Kami tidak hanya membangun website. Kami merancang mesin berperforma tinggi
-            yang siap mendukung kesuksesan bisnis dan akademik Anda melalui desain dan kode yang superior.
+            Kami tidak hanya membangun website, tetapi sistem yang cepat, aman, dan mudah dikembangkan untuk kebutuhan bisnis maupun akademik Anda.
           </p>
         </div>
       </div>

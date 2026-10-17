@@ -2,12 +2,12 @@
 
 import * as React from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import {
   Briefcase,
   GraduationCap,
   Grid2X2,
-  CreditCard,
-  Waypoints,
+  FileText,
   Mail,
   MessageCircle,
   ArrowRight
@@ -18,15 +18,15 @@ import { ZonaeraNama } from "@/components/ui/zonaera-nama";
 import { DEFAULT_WA_URL } from "@/lib/constants";
 
 const NAV_LINKS = [
-  { label: "LAYANAN BISNIS", href: "#services-bisnis", icon: Briefcase },
-  { label: "LAYANAN AKADEMIK", href: "#services-akademik", icon: GraduationCap },
-  { label: "PORTOFOLIO", href: "#portfolio", icon: Grid2X2 },
-  { label: "HARGA", href: "#pricing", icon: CreditCard },
-  { label: "PROSES", href: "#process", icon: Waypoints },
-  { label: "KONTAK", href: "#contact", icon: Mail },
+  { label: "BISNIS", href: "/bisnis", icon: Briefcase },
+  { label: "AKADEMIK", href: "/akademik", icon: GraduationCap },
+  { label: "PORTOFOLIO", href: "/bisnis#portfolio", icon: Grid2X2 },
+  { label: "BRIEF", href: "/brief", icon: FileText },
+  { label: "KONTAK", href: "/#contact", icon: Mail },
 ];
 
 export function Navbar() {
+  const pathname = usePathname();
   return (
     <header
       className="fixed z-50 left-1/2 -translate-x-1/2 transition-all duration-300
@@ -52,8 +52,9 @@ export function Navbar() {
             <Link
               key={link.label}
               href={link.href}
-              className="group relative inline-flex items-center justify-center gap-2 p-2.5 sm:p-2 md:px-4 md:py-2 rounded-full hover:bg-foreground/5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+              className="group relative inline-flex items-center justify-center gap-2 p-2.5 sm:p-2 md:px-4 md:py-2 rounded-full hover:bg-foreground/5 aria-[current=page]:bg-foreground/10 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
               aria-label={link.label}
+              aria-current={pathname === link.href ? "page" : undefined}
             >
               <Icon className="w-5 h-5 lg:hidden text-muted-foreground group-hover:text-foreground transition-colors" strokeWidth={2} />
               <span className="hidden lg:block text-xs font-bold font-sans tracking-[0.1em] text-muted-foreground group-hover:text-foreground transition-colors uppercase">

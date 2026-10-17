@@ -19,13 +19,13 @@ const PROCESS_STEPS = [
   },
   {
     num: "04",
-    title: "Testing, QA & Revisi",
+    title: "Pengujian & Revisi",
     desc: "Pengujian fungsional, performa, keamanan, serta revisi berdasarkan umpan balik.",
   },
   {
     num: "05",
-    title: "Serah Terima Source Code, Deployment & Asistensi",
-    desc: "Penyerahan kode lengkap, peluncuran produksi, dan pelatihan tim Anda.",
+    title: "Serah Terima, Deployment & Pendampingan",
+    desc: "Penyerahan kode, peluncuran ke produksi, dan panduan penggunaan.",
   },
 ];
 
@@ -34,10 +34,10 @@ export function Process() {
     <section id="process" className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 scroll-mt-32">
       <div className="text-center mb-12 md:mb-20 flex flex-col items-center">
         <span className="inline-block font-sans text-xs font-bold tracking-[0.1em] uppercase text-primary mb-4">
-          Our Process
+          Proses Kerja
         </span>
         <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-[48px] font-medium leading-[1.1] tracking-tight text-foreground">
-          ZONAERA Workflow: Dari Ide Hingga Solusi Produksi.
+          Dari Ide Hingga Siap Pakai.
         </h2>
       </div>
 
