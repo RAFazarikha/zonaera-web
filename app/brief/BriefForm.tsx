@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+
 import { useActionState, useState } from "react";
 import { MessageCircle } from "lucide-react";
 import { submitBrief, type BriefState } from "./actions";
@@ -85,6 +87,10 @@ export function BriefForm({ segmen, paket }: { segmen: Segment; paket: string })
       </label>
 
       {state.error && <p role="alert" className="text-sm text-red-600">{state.error}</p>}
+
+      <p className="text-xs text-muted-foreground">
+        Dengan mengirim, Anda setuju data dipakai sesuai <Link href="/privasi" className="underline">Kebijakan Privasi</Link>.
+      </p>
 
       <button
         type="submit"

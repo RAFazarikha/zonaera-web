@@ -28,6 +28,7 @@ export function Footer() {
                 { label: "Layanan Akademik", href: "/akademik" },
                 { label: "Portofolio", href: "/bisnis#portfolio" },
                 { label: "Isi Brief", href: "/brief" },
+                { label: "Kebijakan Privasi", href: "/privasi" },
               ].map((item) => (
                 <li key={item.label}>
                   <Link
