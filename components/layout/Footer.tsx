@@ -2,7 +2,7 @@ import * as React from "react";
 import Link from "next/link";
 import { ArrowUpRight, MessageCircle, Mail } from "lucide-react";
 import { ZonaeraNama } from "@/components/ui/zonaera-nama";
-import { CONTACT_INFO } from "@/lib/constants";
+import { CONTACT_INFO, DEFAULT_WA_URL } from "@/lib/constants";
 
 export function Footer() {
   return (
@@ -48,7 +48,7 @@ export function Footer() {
             <ul className="flex flex-col gap-1 md:gap-4 -mx-2 md:mx-0">
               <li>
                 <a
-                  href={CONTACT_INFO.whatsappUrl}
+                  href={DEFAULT_WA_URL}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="font-sans text-muted-foreground hover:text-primary transition-colors text-sm md:text-base flex items-center gap-2 min-h-11 md:min-h-0 px-2 md:px-0 rounded-lg md:rounded-none hover:bg-foreground/5 md:hover:bg-none"
@@ -73,7 +73,7 @@ export function Footer() {
           <div className="sm:col-span-2 md:col-span-3">
             <h3 className="font-serif text-lg md:text-2xl mb-5 md:mb-6 text-muted">Punya Proyek?</h3>
             <a
-              href={CONTACT_INFO.whatsappUrl}
+              href={DEFAULT_WA_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="group flex items-center gap-3 font-sans text-muted-foreground hover:text-primary transition-colors text-sm md:text-base w-fit min-h-11 md:min-h-0"

@@ -1,7 +1,7 @@
 import * as React from "react";
 import { ZonaeraLogo } from "@/components/ui/zonaera-logo";
 import { MessageCircle } from "lucide-react";
-import { CONTACT_INFO } from "@/lib/constants";
+import { DEFAULT_WA_URL } from "@/lib/constants";
 
 export function CTA() {
   return (
@@ -20,7 +20,7 @@ export function CTA() {
         </p>
 
         <a
-          href={CONTACT_INFO.whatsappUrl}
+          href={DEFAULT_WA_URL}
           target="_blank"
           rel="noopener noreferrer"
           className="w-full sm:w-auto inline-flex items-center justify-center gap-3 rounded-full bg-primary text-primary-foreground hover:bg-primary/90 h-14 px-10 uppercase text-sm font-bold tracking-[0.1em] transition-colors shadow-sm"

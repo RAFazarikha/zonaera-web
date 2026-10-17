@@ -15,7 +15,7 @@ import {
 import { ThemeToggle } from "./ThemeToggle";
 import { ZonaeraLogo } from "@/components/ui/zonaera-logo";
 import { ZonaeraNama } from "@/components/ui/zonaera-nama";
-import { CONTACT_INFO } from "@/lib/constants";
+import { DEFAULT_WA_URL } from "@/lib/constants";
 
 const NAV_LINKS = [
   { label: "LAYANAN BISNIS", href: "#services-bisnis", icon: Briefcase },
@@ -68,7 +68,7 @@ export function Navbar() {
         <ThemeToggle />
 
         <a
-          href={CONTACT_INFO.whatsappUrl}
+          href={DEFAULT_WA_URL}
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center gap-2 rounded-full bg-primary text-primary-foreground hover:bg-primary/90 px-3.5 md:px-4 lg:px-6 h-10 transition-colors shadow-sm"

@@ -1,0 +1,80 @@
+export type Segment = "bisnis" | "akademik";
+
+export type Plan = {
+  id: string;
+  name: string;
+  price: string;
+  period: string;
+  description: string;
+  features: string[];
+  waText: string;
+};
+
+export const ACADEMIC_PLANS: Plan[] = [
+  {
+    id: "task",
+    name: "Paket Task & Mini Project",
+    price: "Mulai dari Rp 75.000",
+    period: " / tugas",
+    description: "Untuk tugas kuliah, praktikum, atau mini project. Cepat, rapi, dan revisi terjamin.",
+    features: [
+      "Kode bersih & terdokumentasi",
+      "Revisi gratis hingga puas",
+      "Estimasi waktu cepat (1-3 hari)",
+      "Asistensi singkat via chat",
+    ],
+    waText: "Halo ZONAERA, saya tertarik dengan Paket Task & Mini Project. Boleh konsultasi?",
+  },
+  {
+    id: "skripsi",
+    name: "Paket Skripsi & Tugas Akhir Full",
+    price: "Mulai dari Rp 1.200.000",
+    period: " / proyek",
+    description: "Sistem lengkap — dari riset hingga deployment. Termasuk arsitektur DB, dokumentasi, & asistensi koding.",
+    features: [
+      "Analisis kebutuhan & alur sistem",
+      "Desain database & API",
+      "Implementasi full-stack (Next.js / Laravel)",
+      "Dokumentasi alur, kode, & user guide",
+      "Sesi asistensi koding hingga sidang",
+    ],
+    waText: "Halo ZONAERA, saya tertarik dengan Paket Skripsi & Tugas Akhir. Boleh konsultasi?",
+  },
+];
+
+export const BUSINESS_PLANS: Plan[] = [
+  {
+    id: "company",
+    name: "Company Profile & Landing Page",
+    price: "Mulai dari Rp 5.000.000",
+    period: " / proyek",
+    description: "Siap pakai, SEO friendly, integrasi domain & hosting, dan responsif di semua perangkat.",
+    features: [
+      "Desain modern & mobile-responsive",
+      "Optimasi SEO dasar (meta, sitemap, schema)",
+      "Integrasi domain & hosting",
+      "Analytics & performance tuning",
+    ],
+    waText: "Halo ZONAERA, saya tertarik dengan paket Company Profile & Landing Page. Boleh konsultasi?",
+  },
+  {
+    id: "custom",
+    name: "Custom ERP & Integrasi AI",
+    price: "Hubungi kami",
+    period: "",
+    description: "Modul bisnis kompleks, integrasi database, otomasi bot AI, dan dukungan prioritas.",
+    features: [
+      "Arsitektur mikroservis / monolitik",
+      "Integrasi database & API eksternal",
+      "AI bot WhatsApp / Telegram",
+      "Dokumentasi lengkap & pelatihan tim",
+      "Dukungan prioritas & maintenance",
+    ],
+    waText: "Halo ZONAERA, saya tertarik dengan Custom ERP & Integrasi AI. Boleh konsultasi?",
+  },
+];
+
+export const PLANS: Record<Segment, Plan[]> = {
+  bisnis: BUSINESS_PLANS,
+  akademik: ACADEMIC_PLANS,
+};

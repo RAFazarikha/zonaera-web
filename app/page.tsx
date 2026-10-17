@@ -22,7 +22,7 @@ export default function Home() {
       <div className="flex flex-col gap-32 md:gap-40 py-32 md:py-40">
         <Process />
         <TechStack />
-        <Pricing />
+        <Pricing segment="bisnis" />
         <FAQ />
       </div>
 

@@ -1,7 +1,7 @@
 import * as React from "react";
 import { ArrowUpRight } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
-import { CONTACT_INFO } from "@/lib/constants";
+import { DEFAULT_WA_URL } from "@/lib/constants";
 
 const PROJECTS = [
   {
@@ -50,7 +50,7 @@ export function Portfolio() {
           </div>
 
           <a
-            href={CONTACT_INFO.whatsappUrl}
+            href={DEFAULT_WA_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 font-sans text-xs font-bold uppercase tracking-[0.1em] text-white/70 hover:text-white transition-colors group min-h-11 md:min-h-0 w-fit"
