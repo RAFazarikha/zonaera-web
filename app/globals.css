@@ -11,7 +11,8 @@
   --card-foreground: oklch(0.2202 0.0098 29.0558);
   --popover: oklch(1.0000 0 0);
   --popover-foreground: oklch(0.2202 0.0098 29.0558);
-  --primary: oklch(0.6303 0.2399 22.0879);
+  --primary: oklch(0.58 0.2399 22.0879);
+  --brand: oklch(0.58 0.2399 22.0879);
   --primary-foreground: oklch(1.0000 0 0);
   --secondary: oklch(0.2288 0.0097 29.0403);
   --secondary-foreground: oklch(0.9791 0 0);
@@ -67,6 +68,7 @@
   --popover: oklch(0.2208 0.0051 39.3777);
   --popover-foreground: oklch(0.9700 0.0045 34.3096);
   --primary: oklch(0.6303 0.2399 22.0879);
+  --brand: oklch(0.58 0.2399 22.0879);
   --primary-foreground: oklch(1.0000 0 0);
   --secondary: oklch(0.9405 0.0102 32.5163);
   --secondary-foreground: oklch(0.1809 0.0054 39.3496);
@@ -120,6 +122,7 @@
   --color-popover: var(--popover);
   --color-popover-foreground: var(--popover-foreground);
   --color-primary: var(--primary);
+  --color-brand: var(--brand);
   --color-primary-foreground: var(--primary-foreground);
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);

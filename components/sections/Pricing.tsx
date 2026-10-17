@@ -62,7 +62,7 @@ export function Pricing({ segment }: { segment: Segment }) {
                   href={waLink(plan.waText)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2 rounded-full h-14 md:h-12 uppercase text-xs font-bold tracking-[0.1em] transition-colors bg-primary text-primary-foreground hover:bg-primary/90"
+                  className="w-full inline-flex items-center justify-center gap-2 rounded-full h-14 md:h-12 uppercase text-xs font-bold tracking-[0.1em] transition-colors bg-brand text-primary-foreground hover:bg-primary/90"
                 >
                   <MessageCircle className="w-4 h-4" />
                   WhatsApp

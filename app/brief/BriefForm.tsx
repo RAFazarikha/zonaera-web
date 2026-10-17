@@ -30,7 +30,7 @@ export function BriefForm({ segmen, paket }: { segmen: Segment; paket: string })
           href={state.waUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-primary-foreground h-12 px-8 uppercase text-xs font-bold tracking-[0.1em]"
+          className="inline-flex items-center justify-center gap-2 rounded-full bg-brand text-primary-foreground h-12 px-8 uppercase text-xs font-bold tracking-[0.1em]"
         >
           <MessageCircle className="w-4 h-4" /> Lanjut ke WhatsApp
         </a>
@@ -95,7 +95,7 @@ export function BriefForm({ segmen, paket }: { segmen: Segment; paket: string })
       <button
         type="submit"
         disabled={pending}
-        className="rounded-full bg-primary text-primary-foreground h-12 uppercase text-xs font-bold tracking-[0.1em] disabled:opacity-60"
+        className="rounded-full bg-brand text-primary-foreground h-12 uppercase text-xs font-bold tracking-[0.1em] disabled:opacity-60"
       >
         {pending ? "Mengirim..." : "Kirim Brief"}
       </button>
