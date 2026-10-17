@@ -95,9 +95,9 @@ function ServiceGrid({ category }: { category: ServiceCategory }) {
                   <Icon strokeWidth={1.5} className="w-6 h-6" />
                 </div>
                 <div>
-                  <h3 className="font-serif text-xl md:text-2xl font-medium mb-2 text-foreground">
+                  <h2 className="font-serif text-xl md:text-2xl font-medium mb-2 text-foreground">
                     {service.title}
-                  </h3>
+                  </h2>
                   <p className="font-sans text-muted-foreground leading-relaxed text-sm md:text-base"
                   >
                     {service.description}

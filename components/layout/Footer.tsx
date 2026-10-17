@@ -14,7 +14,7 @@ export function Footer() {
             <h2 className="font-serif text-2xl sm:text-3xl lg:text-5xl leading-[1.15] font-medium mb-6 max-w-md text-muted">
               Solusi Web untuk Bisnis &amp; Mahasiswa.
             </h2>
-            <p className="font-sans text-muted-foreground text-sm md:text-base max-w-sm leading-relaxed">
+            <p className="font-sans text-secondary-foreground/80 text-sm md:text-base max-w-sm leading-relaxed">
               Meluncurkan sistem bisnis baru atau butuh pendampingan website tugas dan skripsi? ZONAERA siap membantu.
             </p>
           </div>
@@ -33,7 +33,7 @@ export function Footer() {
                 <li key={item.label}>
                   <Link
                     href={item.href}
-                    className="font-sans text-muted-foreground hover:text-primary transition-colors text-sm md:text-base inline-flex items-center min-h-11 md:min-h-0 px-2 md:px-0 rounded-full hover:bg-foreground/5 md:hover:bg-none"
+                    className="font-sans text-secondary-foreground/80 hover:text-primary transition-colors text-sm md:text-base inline-flex items-center min-h-11 md:min-h-0 px-2 md:px-0 rounded-full hover:bg-foreground/5 md:hover:bg-none"
                   >
                     {item.label}
                   </Link>
@@ -51,7 +51,7 @@ export function Footer() {
                   href={DEFAULT_WA_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-sans text-muted-foreground hover:text-primary transition-colors text-sm md:text-base flex items-center gap-2 min-h-11 md:min-h-0 px-2 md:px-0 rounded-lg md:rounded-none hover:bg-foreground/5 md:hover:bg-none"
+                  className="font-sans text-secondary-foreground/80 hover:text-primary transition-colors text-sm md:text-base flex items-center gap-2 min-h-11 md:min-h-0 px-2 md:px-0 rounded-lg md:rounded-none hover:bg-foreground/5 md:hover:bg-none"
                 >
                   <MessageCircle className="w-4 h-4 shrink-0" />
                   WhatsApp Admin
@@ -60,7 +60,7 @@ export function Footer() {
               <li>
                 <a
                   href={`mailto:${CONTACT_INFO.email}`}
-                  className="font-sans text-muted-foreground hover:text-primary transition-colors text-sm md:text-base flex items-center gap-2 min-h-11 md:min-h-0 px-2 md:px-0 rounded-lg md:rounded-none hover:bg-foreground/5 md:hover:bg-none"
+                  className="font-sans text-secondary-foreground/80 hover:text-primary transition-colors text-sm md:text-base flex items-center gap-2 min-h-11 md:min-h-0 px-2 md:px-0 rounded-lg md:rounded-none hover:bg-foreground/5 md:hover:bg-none"
                 >
                   <Mail className="w-4 h-4 shrink-0" />
                   {CONTACT_INFO.email}
@@ -76,7 +76,7 @@ export function Footer() {
               href={DEFAULT_WA_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex items-center gap-3 font-sans text-muted-foreground hover:text-primary transition-colors text-sm md:text-base w-fit min-h-11 md:min-h-0"
+              className="group flex items-center gap-3 font-sans text-secondary-foreground/80 hover:text-primary transition-colors text-sm md:text-base w-fit min-h-11 md:min-h-0"
             >
               Konsultasi Sekarang
               <span className="flex items-center justify-center w-9 h-9 rounded-full bg-foreground text-background group-hover:bg-primary transition-colors">

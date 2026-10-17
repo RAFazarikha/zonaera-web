@@ -7,6 +7,8 @@ export function ZonaeraNama({ className, ...props }: React.SVGProps<SVGSVGElemen
     viewBox="0 0 129 22.6"
     xmlns="http://www.w3.org/2000/svg"
     fill="currentColor"
+    role="img"
+    aria-label="ZONAERA"
     className={className}
     {...props}
   >
@@ -17,7 +19,6 @@ export function ZonaeraNama({ className, ...props }: React.SVGProps<SVGSVGElemen
         strokeLinejoin="round"
         strokeWidth="1.43"
         style={{ paintOrder: "stroke fill markers" }}
-        aria-label="ZONAERA"
       />
     </g>
   </svg>
