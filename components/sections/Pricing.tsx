@@ -19,7 +19,7 @@ export function Pricing({ segment }: { segment: Segment }) {
       </div>
 
       {/* Plans Grid */}
-      <div className={`grid grid-cols-1 md:grid-cols-2 gap-8 items-start mx-auto ${plans.length > 2 ? "xl:grid-cols-4 max-w-7xl" : "max-w-4xl"}`}>
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start mx-auto max-w-5xl">
         {plans.map((plan) => (
           <Card
             key={plan.id}
@@ -31,7 +31,7 @@ export function Pricing({ segment }: { segment: Segment }) {
                 <h3 className="font-sans text-sm font-bold uppercase tracking-wider mb-4 opacity-80">
                   {plan.name}
                 </h3>
-                <div className="flex items-baseline gap-1 mb-4">
+                <div className="flex flex-wrap items-baseline gap-1 mb-4">
                   <span className="font-serif text-3xl sm:text-4xl md:text-5xl font-medium">
                     {plan.price}
                   </span>
