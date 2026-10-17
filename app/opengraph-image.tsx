@@ -26,7 +26,6 @@ export default async function Image() {
           fontWeight: 700,
         }}
       >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={logo} width={200} height={200} alt="" style={{ marginBottom: 24 }} />
         ZONAERA
         <div style={{ fontSize: 28, fontWeight: 400, marginTop: 16, color: "#9CA3AF" }}>
