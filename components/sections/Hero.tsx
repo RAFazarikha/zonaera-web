@@ -25,7 +25,7 @@ export function Hero() {
             <div className="flex flex-col sm:flex-row items-stretch gap-4">
               <Link
                 href="/bisnis"
-                className="w-full sm:w-auto inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground hover:bg-primary/90 h-14 px-8 uppercase text-xs font-bold tracking-[0.1em] transition-colors shadow-sm"
+                className="w-full sm:w-auto inline-flex items-center justify-center rounded-full bg-brand text-primary-foreground hover:bg-brand/90 h-14 px-8 uppercase text-xs font-bold tracking-[0.1em] transition-colors shadow-sm"
               >
                 Untuk Bisnis
               </Link>

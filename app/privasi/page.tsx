@@ -36,7 +36,7 @@ export default function PrivasiPage() {
           <h2 className="font-serif text-xl text-foreground mb-2">Penyimpanan dan hak Anda</h2>
           <p>
             Brief tidak disimpan di database situs; ia hanya ada di riwayat chat Telegram/WhatsApp kami dan kami
-            hapus bila proyek tidak dilanjutkan. Anda dapat meminta akses, koreksi, atau penghapusan data kapan saja
+            hapus bila proyek tidak dilanjutkan; data brief dihapus maksimal 12 bulan setelah proyek selesai atau dibatalkan. Anda dapat meminta akses, koreksi, atau penghapusan data kapan saja
             lewat <a className="underline" href={`mailto:${CONTACT_INFO.email}`}>{CONTACT_INFO.email}</a>.
           </p>
         </section>

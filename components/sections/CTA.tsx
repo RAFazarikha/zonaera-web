@@ -23,7 +23,7 @@ export function CTA() {
           href={DEFAULT_WA_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-full sm:w-auto inline-flex items-center justify-center gap-3 rounded-full bg-primary text-primary-foreground hover:bg-primary/90 h-14 px-10 uppercase text-sm font-bold tracking-[0.1em] transition-colors shadow-sm"
+          className="w-full sm:w-auto inline-flex items-center justify-center gap-3 rounded-full bg-brand text-primary-foreground hover:bg-brand/90 h-14 px-10 uppercase text-sm font-bold tracking-[0.1em] transition-colors shadow-sm"
         >
           <MessageCircle className="w-5 h-5" />
           Konsultasi via WhatsApp

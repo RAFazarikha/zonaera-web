@@ -47,7 +47,7 @@ export function Process() {
 
         {PROCESS_STEPS.map((step, index) => (
           <div key={index} className="flex flex-col gap-6 group">
-            <div className="w-12 h-12 rounded-full bg-background border border-border flex items-center justify-center font-sans text-sm font-bold text-muted-foreground group-hover:bg-primary group-hover:text-primary-foreground group-hover:border-primary transition-colors duration-300"
+            <div className="w-12 h-12 rounded-full bg-background border border-border flex items-center justify-center font-sans text-sm font-bold text-muted-foreground group-hover:bg-brand group-hover:text-primary-foreground group-hover:border-primary transition-colors duration-300"
             >
               {step.num}
             </div>

@@ -3,7 +3,6 @@
 import * as React from "react";
 import { Moon, Sun } from "lucide-react";
 import { useTheme } from "next-themes";
-import { Switch } from "@/components/ui/switch";
 
 export function ThemeToggle() {
   const { setTheme, resolvedTheme } = useTheme();
@@ -25,11 +24,16 @@ export function ThemeToggle() {
   return (
     <div className="flex items-center space-x-2">
       <Sun className="h-4 w-4 text-muted-foreground transition-colors hover:text-foreground" />
-      <Switch
-        checked={resolvedTheme === "dark"}
-        onCheckedChange={(checked) => setTheme(checked ? "dark" : "light")}
+      <button
+        type="button"
+        role="switch"
+        aria-checked={resolvedTheme === "dark"}
         aria-label="Toggle dark mode"
-      />
+        onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
+        className="relative h-[18.4px] w-8 shrink-0 rounded-full bg-input aria-checked:bg-brand transition-colors after:absolute after:-inset-x-3 after:-inset-y-2 focus-visible:ring-3 focus-visible:ring-ring/50 outline-none"
+      >
+        <span className="pointer-events-none block size-4 rounded-full bg-background transition-transform translate-x-px aria-checked:translate-x-[15px]" />
+      </button>
       <Moon className="h-4 w-4 text-muted-foreground transition-colors hover:text-foreground" />
     </div>
   );

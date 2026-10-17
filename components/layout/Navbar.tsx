@@ -72,7 +72,7 @@ export function Navbar() {
           href={DEFAULT_WA_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center gap-2 rounded-full bg-primary text-primary-foreground hover:bg-primary/90 px-3.5 md:px-4 lg:px-6 h-10 transition-colors shadow-sm"
+          className="flex items-center gap-2 rounded-full bg-brand text-primary-foreground hover:bg-brand/90 px-3.5 md:px-4 lg:px-6 h-10 transition-colors shadow-sm"
           aria-label="Konsultasi WhatsApp"
         >
           <MessageCircle className="w-4 h-4 shrink-0" />
