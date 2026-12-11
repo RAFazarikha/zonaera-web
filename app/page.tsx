@@ -7,9 +7,9 @@ import { FAQ } from "@/components/sections/FAQ";
 import { CTA } from "@/components/sections/CTA";
 
 export const metadata = pageMetadata({
-  title: "ZONAERA | Jasa Web untuk Bisnis & Mahasiswa",
+  title: "Jasa Pembuatan Website Surabaya & Lamongan | ZONAERA",
   absoluteTitle: true,
-  description: "Jasa pembuatan website UMKM dan jasa company profile untuk bisnis, serta pendampingan koding skripsi untuk mahasiswa.",
+  description: "Website dan sistem untuk bisnis di Surabaya, Lamongan, dan secara online, serta pendampingan koding untuk mahasiswa. Konsultasi lewat WhatsApp.",
   path: "/",
 });
 
@@ -21,7 +21,7 @@ export default function Home() {
         <WhyUs />
         <Process />
         <TechStack />
-        <FAQ />
+        <FAQ page="home" />
       </div>
       <CTA />
     </>

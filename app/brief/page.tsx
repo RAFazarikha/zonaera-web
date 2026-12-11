@@ -3,7 +3,7 @@ import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 import { BriefForm } from "./BriefForm";
 import type { Segment } from "@/lib/plans";
 
-const description = "Ceritakan kebutuhan website atau sistem Anda, kami hubungi lewat WhatsApp.";
+const description = "Isi brief singkat tentang website, sistem, atau pendampingan koding yang Anda butuhkan. Kami balas lewat WhatsApp.";
 
 export const metadata = pageMetadata({ title: "Isi Brief Proyek", description, path: "/brief" });
 

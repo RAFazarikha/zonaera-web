@@ -16,7 +16,7 @@ const SERVICES_DATA: {
   {
     id: "erp",
     category: "bisnis",
-    title: "ERP & Sistem Manajemen Kustom",
+    title: "Pembuatan ERP & Sistem Manajemen",
     description: "Sistem inventaris, payroll, dan dashboard operasional yang dibangun khusus sesuai alur kerja bisnis Anda.",
     icon: Briefcase,
   },
@@ -30,30 +30,30 @@ const SERVICES_DATA: {
   {
     id: "ai",
     category: "bisnis",
-    title: "Bot AI & Otomasi Alur Kerja",
-    description: "Integrasi LLM, otomasi WhatsApp, dan koneksi API internal untuk mempercepat operasional.",
+    title: "Bot WhatsApp & Otomasi AI",
+    description: "Bot untuk membalas dan meneruskan pesan pelanggan, integrasi LLM, dan koneksi ke API internal agar operasional lebih cepat.",
     icon: Briefcase,
   },
   // Akademik & Mahasiswa
   {
     id: "skripsi",
     category: "akademik",
-    title: "Pendampingan Koding Skripsi & Tugas Akhir",
-    description: "Anda yang membangun aplikasinya (GIS, Clustering, SPK), kami membimbing alur sistem, arahan arsitektur, dan review kode.",
+    title: "Pendampingan Skripsi: GIS, Clustering, SPK",
+    description: "Anda yang membangun aplikasinya, kami memberi konsultasi GIS, clustering, atau sistem pendukung keputusan: alur sistem, arsitektur, dan review kode.",
     icon: GraduationCap,
   },
   {
     id: "fullstack",
     category: "akademik",
-    title: "Review Kode & Debugging Bersama",
+    title: "Bantuan Debugging & Review Kode",
     description: "Kita telusuri bug, refactoring, migrasi database, dan performa bersama, dengan penjelasan agar Anda paham perbaikannya.",
     icon: GraduationCap,
   },
   {
     id: "konsultasi",
     category: "akademik",
-    title: "Pendampingan & Konsultasi Koding",
-    description: "Penjelasan logika program, arsitektur database, dan panduan presentasi/demo web hingga Anda siap sidang.",
+    title: "Bimbingan Project Web",
+    description: "Untuk tugas kuliah dan mini project: penjelasan logika program, rancangan database, serta persiapan presentasi dan demo.",
     icon: GraduationCap,
   },
 ];
@@ -121,12 +121,12 @@ export function Services({ segment }: { segment: ServiceCategory }) {
           Layanan
         </span>
         <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-[48px] font-medium leading-[1.1] tracking-tight text-foreground max-w-2xl">
-          {isBisnis ? "Sistem Digital untuk Bisnis Anda." : "Pendampingan Koding Skripsi dan Tugas Kuliah."}
+          {isBisnis ? "Jasa Website UMKM, Company Profile, dan Sistem Bisnis." : "Pendampingan Skripsi Informatika dan Mentor Coding."}
         </h1>
         <p className="font-sans text-muted-foreground leading-relaxed text-sm md:text-base max-w-xl mt-6">
           {isBisnis
-            ? "Dari website UMKM dan company profile sampai ERP kustom dan otomasi AI, dikerjakan dengan kode rapi dan mudah dirawat."
-            : "Anda yang mengerjakan, kami membimbing: penjelasan konsep, review kode, debugging bersama, dan arahan arsitektur."}
+            ? "Dari landing page sampai pembuatan ERP dan bot WhatsApp, dikerjakan dengan kode rapi dan mudah dirawat. Melayani Surabaya dan Lamongan, juga secara online."
+            : "Anda yang mengerjakan, kami membimbing: penjelasan konsep, review kode, debugging bersama, dan arahan arsitektur untuk skripsi maupun tugas kuliah."}
         </p>
       </div>
 

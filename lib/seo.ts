@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SITE_NAME, SITE_URL } from "./site";
+import { AREA_SERVED, SITE_NAME, SITE_URL } from "./site";
 
 export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 
@@ -44,7 +44,7 @@ export function serviceJsonLd(name: string, description: string, path: string) {
     name,
     description,
     url: `${SITE_URL}${path}`,
-    areaServed: "ID",
+    areaServed: AREA_SERVED,
     provider: { "@type": "Organization", "@id": ORGANIZATION_ID, name: SITE_NAME, url: SITE_URL },
   };
 }

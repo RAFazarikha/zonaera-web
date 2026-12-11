@@ -6,7 +6,8 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { JsonLd } from "@/components/JsonLd";
 import { ORGANIZATION_ID } from "@/lib/seo";
-import { SITE_EMAIL, SITE_NAME, SITE_URL } from "@/lib/site";
+import { CONTACT_INFO } from "@/lib/constants";
+import { AREA_SERVED, SITE_EMAIL, SITE_NAME, SITE_URL } from "@/lib/site";
 
 const manrope = Manrope({
   subsets: ["latin"],
@@ -26,7 +27,7 @@ const jetbrains = JetBrains_Mono({
   display: 'swap',
 });
 
-const SITE_DESC = "Jasa pembuatan website UMKM, company profile, ERP, dan otomasi AI untuk bisnis, serta pendampingan koding skripsi untuk mahasiswa.";
+const SITE_DESC = "Jasa pembuatan website UMKM, company profile, ERP, dan otomasi AI di Surabaya, Lamongan, dan secara online, serta pendampingan koding mahasiswa.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -47,6 +48,13 @@ const jsonLd = {
       logo: `${SITE_URL}/zonaera-logo.svg`,
       email: SITE_EMAIL,
       description: SITE_DESC,
+      areaServed: AREA_SERVED,
+      contactPoint: {
+        "@type": "ContactPoint",
+        telephone: `+${CONTACT_INFO.whatsappNumber}`,
+        contactType: "customer service",
+        availableLanguage: "id",
+      },
     },
     {
       "@type": "WebSite",

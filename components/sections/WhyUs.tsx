@@ -6,7 +6,7 @@ const ADVANTAGES = [
   {
     id: "accuracy",
     title: "Kode Rapi & Arsitektur Modern",
-    description: "Arsitektur modern Next.js/Laravel, bebas bug, dan mudah di-maintain untuk jangka panjang.",
+    description: "Arsitektur modern Next.js/Laravel, teruji, dan mudah di-maintain untuk jangka panjang.",
     icon: Layers,
     imageClass: "bg-gradient-to-br from-stone-200 to-stone-300 dark:from-stone-800 dark:to-stone-900",
   },

@@ -15,11 +15,11 @@ export function Hero() {
             </div>
 
             <h1 className="font-sans text-3xl sm:text-4xl lg:text-5xl xl:text-6xl leading-[1.15] font-semibold text-foreground tracking-tight mb-6">
-              Website dan Sistem yang <span className="text-primary italic font-light font-serif">Rapi</span>, untuk Bisnis dan Kuliah Anda.
+              Jasa Pembuatan Website yang <span className="text-primary italic font-light font-serif">Rapi</span> untuk Bisnis, Pendampingan Koding untuk Kuliah.
             </h1>
 
             <p className="font-sans text-base md:text-lg lg:text-xl text-muted-foreground leading-relaxed max-w-xl mb-8">
-              Dari ERP kustom, company profile, dan otomasi AI untuk bisnis, sampai pendampingan koding skripsi dan tugas kuliah untuk mahasiswa.
+              Website dan sistem kustom untuk bisnis, serta pendampingan koding untuk mahasiswa. Melayani Surabaya dan Lamongan, juga secara online.
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch gap-4">
