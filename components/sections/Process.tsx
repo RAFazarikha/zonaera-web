@@ -5,17 +5,17 @@ const PROCESS_STEPS = [
   {
     num: "01",
     title: "Konsultasi & Briefing Kebutuhan",
-    desc: "Mengerti target bisnis atau tujuan akademik, serta alur kerja yang diperlukan.",
+    desc: "Mengerti target bisnis atau tujuan akademik, serta alur kerja yang diperlukan. Untuk akademik, Anda yang mengerjakan dan kami membimbing.",
   },
   {
     num: "02",
     title: "Perancangan UI/UX & Arsitektur Database",
-    desc: "Wireframing, desain antarmuka, dan perencanaan struktur data yang skalabel.",
+    desc: "Bisnis kami rancang, akademik kami dampingi: wireframing, desain antarmuka, dan perencanaan struktur data yang skalabel.",
   },
   {
     num: "03",
     title: "Development & Integrasi Sistem / AI",
-    desc: "Pengembangan frontend/backend, integrasi API, dan penerapan AI bila diperlukan.",
+    desc: "Pengembangan frontend/backend, integrasi API, dan AI bila diperlukan. Untuk akademik, Anda yang menulis kode dengan bimbingan kami.",
   },
   {
     num: "04",
@@ -25,7 +25,7 @@ const PROCESS_STEPS = [
   {
     num: "05",
     title: "Serah Terima, Deployment & Pendampingan",
-    desc: "Penyerahan kode, peluncuran ke produksi, dan panduan penggunaan.",
+    desc: "Bisnis: penyerahan kode, peluncuran ke produksi, dan panduan penggunaan. Akademik: sesi review akhir dan pendampingan deployment.",
   },
 ];
 

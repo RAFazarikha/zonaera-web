@@ -9,11 +9,11 @@ import {
 const FAQS = [
   {
     question: "Berapa lama pengerjaan proyek?",
-    answer: "Tergantung cakupan. Tugas kecil biasanya 1-3 hari, landing page atau company profile beberapa minggu, sedangkan sistem kustom (ERP, integrasi AI) ditentukan setelah brief dan pembagian tahap.",
+    answer: "Tergantung cakupan. Pendampingan tugas kecil biasanya 1-3 hari, landing page atau company profile beberapa minggu, sedangkan sistem kustom (ERP, integrasi AI) ditentukan setelah brief dan pembagian tahap.",
   },
   {
     question: "Apakah ada dukungan setelah proyek selesai?",
-    answer: "Ya. Perbaikan bug pada fitur yang disepakati ditangani setelah serah terima. Maintenance rutin, keamanan, dan fitur baru bisa dibuat sebagai paket terpisah.",
+    answer: "Ya. Untuk proyek bisnis, perbaikan bug pada fitur yang disepakati ditangani setelah serah terima. Maintenance rutin, keamanan, dan fitur baru bisa dibuat sebagai paket terpisah.",
   },
   {
     question: "Bagaimana cara berkomunikasi selama proyek?",

@@ -38,15 +38,15 @@ const SERVICES_DATA: {
   {
     id: "skripsi",
     category: "akademik",
-    title: "Web Skripsi & Tugas Akhir",
-    description: "Pengembangan aplikasi web berbasis riset — GIS, Clustering, SPK — lengkap dengan asistensi alur sistem.",
+    title: "Pendampingan Koding Skripsi & Tugas Akhir",
+    description: "Anda yang membangun aplikasinya (GIS, Clustering, SPK), kami membimbing alur sistem, arahan arsitektur, dan review kode.",
     icon: GraduationCap,
   },
   {
     id: "fullstack",
     category: "akademik",
-    title: "Pengembangan Web Full-Stack & Perbaikan Bug",
-    description: "Refactoring kode, migrasi database, perbaikan bug, dan optimasi performa untuk proyek web Anda.",
+    title: "Review Kode & Debugging Bersama",
+    description: "Kita telusuri bug, refactoring, migrasi database, dan performa bersama, dengan penjelasan agar Anda paham perbaikannya.",
     icon: GraduationCap,
   },
   {
@@ -121,12 +121,12 @@ export function Services({ segment }: { segment: ServiceCategory }) {
           Layanan
         </span>
         <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-[48px] font-medium leading-[1.1] tracking-tight text-foreground max-w-2xl">
-          {isBisnis ? "Sistem Digital untuk Bisnis Anda." : "Pendampingan Web untuk Tugas dan Skripsi."}
+          {isBisnis ? "Sistem Digital untuk Bisnis Anda." : "Pendampingan Koding Skripsi dan Tugas Kuliah."}
         </h1>
         <p className="font-sans text-muted-foreground leading-relaxed text-sm md:text-base max-w-xl mt-6">
           {isBisnis
-            ? "Dari company profile sampai ERP kustom dan otomasi AI, dikerjakan dengan kode rapi dan mudah dirawat."
-            : "Bantuan pembuatan web, perbaikan bug, dan pendampingan teknis dengan kode rapi, lengkap dengan dokumentasi."}
+            ? "Dari website UMKM dan company profile sampai ERP kustom dan otomasi AI, dikerjakan dengan kode rapi dan mudah dirawat."
+            : "Anda yang mengerjakan, kami membimbing: penjelasan konsep, review kode, debugging bersama, dan arahan arsitektur."}
         </p>
       </div>
 

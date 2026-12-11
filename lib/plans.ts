@@ -1,3 +1,5 @@
+import { CLIENT_HOST } from "./site";
+
 export type Segment = "bisnis" | "akademik";
 
 export type Plan = {
@@ -16,12 +18,12 @@ export const ACADEMIC_PLANS: Plan[] = [
     name: "Paket Task & Mini Project",
     price: "Mulai dari Rp 75.000",
     period: " / tugas",
-    description: "Untuk tugas kuliah, praktikum, atau mini project. Cepat dan rapi, dengan maksimal 5 kali revisi.",
+    description: "Pendampingan untuk tugas kuliah, praktikum, atau mini project yang Anda kerjakan, dengan maksimal 5 kali revisi.",
     features: [
-      "Kode bersih & terdokumentasi",
+      "Review kode & saran perbaikan",
       "Maksimal 5 kali revisi",
-      "Estimasi waktu cepat (1-3 hari)",
-      "Asistensi singkat via chat",
+      "Estimasi pendampingan 1-3 hari",
+      "Asistensi singkat & debugging bersama via chat",
     ],
     waText: "Halo ZONAERA, saya tertarik dengan Paket Task & Mini Project. Boleh konsultasi?",
   },
@@ -30,12 +32,12 @@ export const ACADEMIC_PLANS: Plan[] = [
     name: "Pendampingan Teknis Skripsi",
     price: "Mulai dari Rp 1.200.000",
     period: " / proyek",
-    description: "Sistem lengkap — dari riset hingga deployment. Termasuk arsitektur DB, dokumentasi, & asistensi koding.",
+    description: "Dari riset hingga deployment: Anda yang membangun, kami membimbing arsitektur DB, dokumentasi, & koding.",
     features: [
-      "Analisis kebutuhan & alur sistem",
-      "Desain database & API",
-      "Implementasi full-stack (Next.js / Laravel)",
-      "Dokumentasi alur, kode, & user guide",
+      "Bimbingan analisis kebutuhan & alur sistem",
+      "Arahan desain database & API",
+      "Pendampingan implementasi full-stack (Next.js / Laravel)",
+      "Review dokumentasi alur, kode, & user guide",
       "Sesi asistensi koding hingga sidang",
       "Maksimal 5 kali revisi",
     ],
@@ -78,7 +80,7 @@ export const BUSINESS_PLANS: Plan[] = [
     name: "Hosting Subdomain",
     price: "Rp 750.000",
     period: " / tahun",
-    description: "Website Anda online di klien.zonaera.dev, siap pakai tanpa urus server.",
+    description: `Website Anda online di ${CLIENT_HOST}, siap pakai tanpa urus server.`,
     features: [
       "Hosting & SSL",
       "Backup mingguan",

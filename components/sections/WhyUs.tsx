@@ -19,8 +19,8 @@ const ADVANTAGES = [
   },
   {
     id: "strategy",
-    title: "Kerahasiaan & Komitmen Tenggat",
-    description: "Data Anda dijaga kerahasiaannya dan pengerjaan mengikuti tenggat yang disepakati di awal.",
+    title: "Kerahasiaan & Komitmen Jadwal",
+    description: "Data Anda dijaga kerahasiaannya dan jadwal mengikuti tenggat yang disepakati di awal.",
     icon: Clock,
     imageClass: "bg-gradient-to-bl from-stone-300 to-stone-100 dark:from-stone-700 dark:to-stone-900",
   },

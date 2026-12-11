@@ -15,7 +15,7 @@ export function Footer() {
               Solusi Web untuk Bisnis &amp; Mahasiswa.
             </h2>
             <p className="font-sans text-secondary-foreground/80 text-sm md:text-base max-w-sm leading-relaxed">
-              Meluncurkan sistem bisnis baru atau butuh pendampingan website tugas dan skripsi? ZONAERA siap membantu.
+              Meluncurkan sistem bisnis baru atau butuh pendampingan koding skripsi dan tugas? ZONAERA siap membantu.
             </p>
           </div>
 

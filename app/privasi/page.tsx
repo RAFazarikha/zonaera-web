@@ -1,14 +1,15 @@
-import type { Metadata } from "next";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 import { CONTACT_INFO } from "@/lib/constants";
 
-export const metadata: Metadata = {
-  title: "Kebijakan Privasi",
-  description: "Data apa yang kami kumpulkan lewat formulir brief dan bagaimana kami memakainya.",
-};
+const description = "Data apa yang kami kumpulkan lewat formulir brief dan bagaimana kami memakainya.";
+
+export const metadata = pageMetadata({ title: "Kebijakan Privasi", description, path: "/privasi" });
 
 export default function PrivasiPage() {
   return (
     <div className="max-w-2xl mx-auto px-6 pt-32 pb-32 text-sm md:text-base leading-relaxed">
+      <JsonLd data={breadcrumbJsonLd("Kebijakan Privasi", "/privasi")} />
       <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl font-medium leading-[1.1] mb-8">Kebijakan Privasi</h1>
       <div className="flex flex-col gap-6 text-muted-foreground">
         <section>
@@ -40,7 +41,7 @@ export default function PrivasiPage() {
             lewat <a className="underline" href={`mailto:${CONTACT_INFO.email}`}>{CONTACT_INFO.email}</a>.
           </p>
         </section>
-        <p className="text-xs">Terakhir diperbarui: 17 Oktober 2026.</p>
+        <p className="text-xs">Terakhir diperbarui: 11 Desember 2026.</p>
       </div>
     </div>
   );

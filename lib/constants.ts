@@ -1,6 +1,8 @@
+import { SITE_EMAIL } from "./site";
+
 export const CONTACT_INFO = {
   whatsappNumber: "6285179836336",
-  email: "halo@zonaera.dev"
+  email: SITE_EMAIL
 };
 
 export const waLink = (text: string) =>

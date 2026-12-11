@@ -19,7 +19,7 @@ export function Hero() {
             </h1>
 
             <p className="font-sans text-base md:text-lg lg:text-xl text-muted-foreground leading-relaxed max-w-xl mb-8">
-              Dari ERP kustom, company profile, dan otomasi AI untuk bisnis, sampai pendampingan teknis website tugas dan skripsi untuk mahasiswa.
+              Dari ERP kustom, company profile, dan otomasi AI untuk bisnis, sampai pendampingan koding skripsi dan tugas kuliah untuk mahasiswa.
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch gap-4">
