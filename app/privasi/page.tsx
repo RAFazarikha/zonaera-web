@@ -2,7 +2,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 import { CONTACT_INFO } from "@/lib/constants";
 
-const description = "Data apa yang kami kumpulkan lewat formulir brief dan bagaimana kami memakainya.";
+const description = "Data apa yang kami kumpulkan lewat formulir brief ZONAERA, untuk apa dipakai, ke mana dikirim, dan hak Anda atas data itu.";
 
 export const metadata = pageMetadata({ title: "Kebijakan Privasi", description, path: "/privasi" });
 
@@ -28,7 +28,7 @@ export default function PrivasiPage() {
         <section>
           <h2 className="font-serif text-xl text-foreground mb-2">Ke mana data dikirim</h2>
           <p>
-            Isi brief dikirim ke pemilik ZONAERA melalui Telegram (layanan pihak ketiga, servernya bisa berada di luar
+            Isi brief dikirim ke pemilik ZONAERA melalui Discord (layanan pihak ketiga, servernya bisa berada di luar
             Indonesia). Jika Anda menekan &ldquo;Lanjut ke WhatsApp&rdquo;, ringkasan brief dikirim lewat WhatsApp.
             Kami tidak menjual atau membagikan data Anda ke pihak lain.
           </p>
@@ -36,7 +36,7 @@ export default function PrivasiPage() {
         <section>
           <h2 className="font-serif text-xl text-foreground mb-2">Penyimpanan dan hak Anda</h2>
           <p>
-            Brief tidak disimpan di database situs; ia hanya ada di riwayat chat Telegram/WhatsApp kami dan kami
+            Brief tidak disimpan di database situs; ia hanya ada di riwayat chat Discord/WhatsApp kami dan kami
             hapus bila proyek tidak dilanjutkan; data brief dihapus maksimal 12 bulan setelah proyek selesai atau dibatalkan. Anda dapat meminta akses, koreksi, atau penghapusan data kapan saja
             lewat <a className="underline" href={`mailto:${CONTACT_INFO.email}`}>{CONTACT_INFO.email}</a>.
           </p>

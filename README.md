@@ -14,12 +14,11 @@ bun run build && bun run start
 ```
 
 ## Environment
-Untuk dev, isi di `.env.local`. Di produksi, secret ada di `.env.production` di server (contoh: `deploy/env.production.example`). Tanpa token Telegram form tetap jalan, tetapi lead hanya diarahkan ke WhatsApp.
+Untuk dev, isi di `.env.local`. Di produksi, secret ada di `.env.production` di server (contoh: `deploy/env.production.example`). Tanpa webhook Discord form tetap jalan, tetapi lead hanya diarahkan ke WhatsApp.
 
 | Variabel | Fungsi | Sumber di produksi |
 |---|---|---|
-| `TELEGRAM_BOT_TOKEN` | Token bot dari @BotFather | `.env.production` (runtime) |
-| `TELEGRAM_CHAT_ID` | Chat ID penerima notifikasi brief | `.env.production` (runtime) |
+| `DISCORD_WEBHOOK_URL` | Webhook channel penerima notifikasi brief (Edit Channel -> Integrations -> Webhooks). Rahasia. | `.env.production` (runtime) |
 | `NEXT_PUBLIC_SITE_URL` | URL situs (default `https://zonaera.web.id`), di-inline saat **build** | GitHub variable (build arg) |
 
 ## CI/CD & Deploy
@@ -56,7 +55,7 @@ Variables (Settings -> Secrets and variables -> Actions -> Variables -> **Reposi
 | `NEXT_PUBLIC_SITE_URL` | `https://zonaera.web.id` |
 | `DEPLOY_ENABLED` | `true` untuk mengaktifkan job deploy. Harus repository variable karena dibaca di `if` level job. |
 
-Token Telegram **tidak** dibuat di GitHub.
+URL webhook Discord **tidak** dibuat di GitHub.
 
 ### Setup satu kali di server
 
