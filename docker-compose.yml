@@ -1,0 +1,38 @@
+name: zonaera
+
+services:
+  zonaera:
+    image: zonaera:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
+      # Public value inlined by Next.js at build time; required for `compose build`.
+      args:
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:?set NEXT_PUBLIC_SITE_URL}
+    container_name: zonaera
+    restart: unless-stopped
+    # Loopback only: public traffic goes through nginx (which also does the rate limiting).
+    # Do NOT change to "3102:3000"/0.0.0.0: published ports bypass the firewall.
+    ports:
+      - "127.0.0.1:3102:3000"
+    # Server-only secrets are read at runtime and never baked into the image.
+    env_file:
+      - .env.production
+    # Shared server: keep a runaway process from starving the other apps.
+    mem_limit: 512m
+    pids_limit: 256
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:3000/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

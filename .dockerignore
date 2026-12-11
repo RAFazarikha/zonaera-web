@@ -1,0 +1,11 @@
+node_modules
+.next
+.git
+.omc
+.claude
+**/.env*
+*.tsbuildinfo
+*.md
+deploy
+Dockerfile
+docker-compose.yml

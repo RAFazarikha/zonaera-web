@@ -1,0 +1,71 @@
+name: CI/CD
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
+        with:
+          bun-version: 1.4.5
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 24
+
+      - run: bun install --frozen-lockfile
+      - run: bun run lint
+      - run: bun test
+
+      - name: Build
+        env:
+          NEXT_PUBLIC_SITE_URL: https://zonaera.web.id
+        run: bun run build
+
+  deploy:
+    needs: check
+    # Only from main, and only when the repository variable DEPLOY_ENABLED is "true".
+    # (A job-level `if` cannot read environment variables, so it must be a repository variable.)
+    if: >-
+      (github.event_name == 'push' || github.event_name == 'workflow_dispatch') &&
+      github.ref == 'refs/heads/main' &&
+      vars.DEPLOY_ENABLED == 'true'
+    environment: production
+    # Deploys never overlap; a newer one waits for the running one to finish.
+    concurrency:
+      group: deploy-production
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Deploy to Virtual Machine
+        uses: appleboy/ssh-action@029f5b4aeeeb58fdfe1410a5d17f967dacf36262 # v1.0.3
+        env:
+          # Public value only. Server-only secrets live in .env.production on the server.
+          NEXT_PUBLIC_SITE_URL: ${{ vars.NEXT_PUBLIC_SITE_URL }}
+          PROJECT_PATH: ${{ secrets.ZONAERA_PROJECT_PATH }}
+        with:
+          host: ${{ secrets.VM_HOST }}
+          username: ${{ secrets.VM_USERNAME }}
+          key: ${{ secrets.VM_SSH_KEY }}
+          port: ${{ secrets.VM_PORT }}
+          script_stop: true
+          command_timeout: 30m
+          envs: NEXT_PUBLIC_SITE_URL,PROJECT_PATH
+          script: |
+            cd "${PROJECT_PATH:?ZONAERA_PROJECT_PATH secret is empty}"
+            git pull --ff-only origin main
+            bash deploy/deploy.sh
