@@ -8,9 +8,9 @@ export function Footer() {
   return (
     <footer className="bg-secondary text-secondary-foreground rounded-t-[2.5rem] md:rounded-t-[4rem] pt-16 sm:pt-20 overflow-hidden relative border-t border-border/40">
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-12 gap-10 md:gap-8 mb-10 md:mb-22">
-          {/* Main Intro (Col 1-5) */}
-          <div className="sm:col-span-2 md:col-span-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-[1fr_auto_auto_auto] gap-10 md:gap-8 lg:gap-12 mb-10 md:mb-22">
+          {/* Main Intro */}
+          <div className="sm:col-span-2 md:col-span-3 lg:col-span-1">
             <h2 className="font-serif text-2xl sm:text-3xl lg:text-5xl leading-[1.15] font-medium mb-6 max-w-md text-muted">
               Solusi Web untuk Bisnis &amp; Mahasiswa.
             </h2>
@@ -70,7 +70,7 @@ export function Footer() {
           </div>
 
           {/* CTA */}
-          <div className="sm:col-span-2 md:col-span-3">
+          <div className="sm:col-span-2 md:col-span-1">
             <h3 className="font-serif text-lg md:text-2xl mb-5 md:mb-6 text-muted">Punya Proyek?</h3>
             <a
               href={DEFAULT_WA_URL}
