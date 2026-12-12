@@ -16,6 +16,11 @@ test("valid", () => {
   const r = parseBrief(form(), NOW);
   expect("data" in r && r.data.wa).toBe("081234567890");
 });
+test("error validasi menunjuk field-nya", () => {
+  for (const [field, value] of [["nama", "a"], ["wa", "123"], ["deskripsi", "halo"]]) {
+    expect(parseBrief(form({ [field]: value }), NOW)).toMatchObject({ field });
+  }
+});
 test("honeypot terisi ditolak", () => expect("error" in parseBrief(form({ website: "x" }), NOW)).toBe(true));
 test("terlalu cepat ditolak", () => expect("error" in parseBrief(form({ ts: String(NOW - 1000) }), NOW)).toBe(true));
 test("ts hilang ditolak", () => expect("error" in parseBrief(form({ ts: "" }), NOW)).toBe(true));

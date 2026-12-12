@@ -17,7 +17,7 @@ const MAX_FILL_MS = 6 * 60 * 60 * 1000;
 const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
 
 // Validasi + anti-spam (honeypot "website" dan waktu isi "ts"). Return error atau data bersih.
-export function parseBrief(f: FormData, now = Date.now()): { error: string } | { data: Brief } {
+export function parseBrief(f: FormData, now = Date.now()): { error: string; field?: "nama" | "wa" | "deskripsi" } | { data: Brief } {
   if (str(f, "website")) return { error: "Permintaan ditolak." };
   const elapsed = now - Number(str(f, "ts"));
   if (!(elapsed >= MIN_FILL_MS && elapsed <= MAX_FILL_MS)) {
@@ -38,10 +38,10 @@ export function parseBrief(f: FormData, now = Date.now()): { error: string } | {
     deadline: str(f, "deadline").slice(0, 60),
     budget: str(f, "budget").slice(0, 60),
   };
-  if (data.nama.length < 2 || data.nama.length > 80) return { error: "Nama wajib diisi (2-80 karakter)." };
-  if (!/^(\+62|62|0)8\d{7,12}$/.test(data.wa)) return { error: "Nomor WhatsApp tidak valid (contoh 0812xxxxxxx)." };
+  if (data.nama.length < 2 || data.nama.length > 80) return { error: "Nama wajib diisi (2-80 karakter).", field: "nama" };
+  if (!/^(\+62|62|0)8\d{7,12}$/.test(data.wa)) return { error: "Nomor WhatsApp tidak valid (contoh 0812xxxxxxx).", field: "wa" };
   if (data.deskripsi.length < 20 || data.deskripsi.length > 2000) {
-    return { error: "Deskripsi kebutuhan 20-2000 karakter." };
+    return { error: "Deskripsi kebutuhan 20-2000 karakter.", field: "deskripsi" };
   }
   return { data };
 }

@@ -76,9 +76,6 @@ export function FAQ({ page }: { page: keyof typeof FAQS }) {
   return (
     <section className="container mx-auto px-6 max-w-200 scroll-mt-32">
       <div className="text-center mb-12 flex flex-col items-center">
-        <span className="inline-block font-sans text-xs font-bold tracking-[0.1em] uppercase text-primary mb-4">
-          FAQ
-        </span>
         <h2 className="font-serif text-4xl font-medium leading-[1.1] tracking-tight text-foreground">
           Pertanyaan yang Sering Diajukan
         </h2>

@@ -27,9 +27,6 @@ export function WhyUs() {
     <section id="why-us" className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 scroll-mt-32">
       <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12 md:mb-20">
         <div className="max-w-2xl">
-          <span className="inline-block font-sans text-xs font-bold tracking-[0.1em] uppercase text-primary mb-4">
-            Kenapa ZONAERA
-          </span>
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-[48px] font-medium leading-[1.1] tracking-tight text-foreground">
             Dibangun dengan teliti, dirawat dengan mudah.
           </h2>

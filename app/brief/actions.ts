@@ -2,7 +2,7 @@
 
 import { parseBrief, briefWaUrl, briefSummary } from "@/lib/brief";
 
-export type BriefState = { error?: string; waUrl?: string; sent?: boolean };
+export type BriefState = { error?: string; field?: "nama" | "wa" | "deskripsi"; waUrl?: string; sent?: boolean };
 
 // Input publik: matikan markdown Discord (termasuk link tersamar [teks](url)).
 const md = (s: string) => s.replace(/[\\`*_~|>#[\]()]/g, "\\$&");
@@ -11,7 +11,7 @@ const line = (s: string) => md(s.replace(/\s+/g, " "));
 
 export async function submitBrief(_prev: BriefState, formData: FormData): Promise<BriefState> {
   const r = parseBrief(formData);
-  if ("error" in r) return { error: r.error };
+  if ("error" in r) return r;
   const { data } = r;
 
   let sent = false;

@@ -29,12 +29,12 @@ export function Navbar() {
     <header
       className="fixed z-50 left-1/2 -translate-x-1/2 transition-all duration-300
                  bottom-5 md:bottom-auto md:top-6
-                 w-[calc(100%-1.5rem)] sm:w-[440px] md:w-auto max-w-7xl
+                 w-[calc(100%-1rem)] sm:w-[440px] md:w-auto max-w-7xl
                  bg-background/80 backdrop-blur-xl border border-border/50 shadow-[0_8px_32px_rgba(0,0,0,0.08)]
-                 dark:shadow-[0_8px_32px_rgba(255,255,255,0.04)] rounded-full px-3 sm:px-4 py-3 md:py-2
-                 flex items-center justify-between md:justify-center gap-1 sm:gap-2 md:gap-8"
+                 dark:shadow-[0_8px_32px_rgba(255,255,255,0.04)] rounded-full px-2 sm:px-4 py-1.5 md:py-2
+                 flex items-center justify-between md:justify-center gap-0 sm:gap-2 md:gap-8"
     >
-      <Link href="/" className="flex items-center gap-2 shrink-0 group" aria-label="ZONAERA — Beranda">
+      <Link href="/" className="flex items-center gap-2 h-11 shrink-0 group" aria-label="ZONAERA — Beranda">
         <div className="w-8 h-8 rounded-full bg-background text-foreground flex items-center justify-center font-bold font-serif text-xl group-hover:scale-105 transition-transform">
           <ZonaeraLogo className="size-full" />
         </div>
@@ -43,19 +43,18 @@ export function Navbar() {
         </span>
       </Link>
 
-      <nav className="flex items-center justify-center gap-0 sm:gap-2" aria-label="Navigasi utama">
+      <nav className="flex items-center justify-center gap-0 min-[360px]:gap-1.5 sm:gap-2" aria-label="Navigasi utama">
         {NAV_LINKS.map((link) => {
           const Icon = link.icon;
           return (
             <Link
               key={link.label}
               href={link.href}
-              className="group relative inline-flex items-center justify-center gap-2 p-2 md:px-4 md:py-2 rounded-full hover:bg-foreground/5 aria-[current=page]:bg-foreground/10 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
-              aria-label={link.label}
+              className="group relative inline-flex flex-col lg:flex-row items-center justify-center gap-0.5 h-11 min-w-10 min-[390px]:min-w-11 lg:px-4 rounded-full hover:bg-foreground/5 aria-[current=page]:bg-foreground/10 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
               aria-current={pathname === link.href ? "page" : undefined}
             >
               <Icon className="w-5 h-5 lg:hidden text-muted-foreground group-hover:text-foreground transition-colors" strokeWidth={2} />
-              <span className="hidden lg:block text-xs font-bold font-sans tracking-[0.1em] text-muted-foreground group-hover:text-foreground transition-colors uppercase">
+              <span className="text-[10px] leading-none lg:text-xs font-bold font-sans lg:tracking-[0.1em] text-muted-foreground group-hover:text-foreground transition-colors uppercase">
                 {link.label}
               </span>
             </Link>
@@ -63,14 +62,14 @@ export function Navbar() {
         })}
       </nav>
 
-      <div className="flex items-center gap-2 shrink-0">
+      <div className="flex items-center gap-1 sm:gap-2 shrink-0">
         <ThemeToggle />
 
         <a
           href={DEFAULT_WA_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center gap-2 rounded-full bg-brand text-primary-foreground hover:bg-brand/90 px-2.5 sm:px-3.5 md:px-4 lg:px-6 h-10 transition-colors shadow-sm"
+          className="flex items-center gap-2 rounded-full bg-brand text-primary-foreground hover:bg-brand/90 justify-center w-10 min-[390px]:w-11 md:w-auto md:px-4 lg:px-6 h-11 transition-colors shadow-sm"
           aria-label="Konsultasi WhatsApp"
         >
           <MessageCircle className="w-4 h-4 shrink-0" />

@@ -1,6 +1,7 @@
 import * as React from "react";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import Link from "next/link";
+import { DashboardMockup } from "./DashboardMockup";
 
 export function Hero() {
   return (
@@ -8,13 +9,8 @@ export function Hero() {
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Kiri: Tipografi dan Copywriting */}
-          <div className="lg:col-span-12 flex flex-col justify-center max-w-3xl">
-            <div className="inline-flex items-center gap-2 rounded-full bg-brand px-4 py-2 text-xs font-bold text-primary-foreground mb-6 w-fit">
-              <Sparkles className="w-4 h-4" />
-              Jasa Web untuk Bisnis & Mahasiswa
-            </div>
-
-            <h1 className="font-sans text-3xl sm:text-4xl lg:text-5xl xl:text-6xl leading-[1.15] font-semibold text-foreground tracking-tight mb-6">
+          <div className="lg:col-span-7 flex flex-col justify-center max-w-3xl">
+            <h1 className="font-sans text-3xl sm:text-4xl lg:text-5xl leading-[1.15] font-semibold text-foreground tracking-tight mb-6">
               Jasa Pembuatan Website yang <span className="text-primary italic font-light font-serif">Rapi</span> untuk Bisnis, Pendampingan Koding untuk Kuliah.
             </h1>
 
@@ -39,6 +35,7 @@ export function Hero() {
             </div>
           </div>
 
+          <DashboardMockup className="hidden lg:block lg:col-span-5" />
         </div>
       </div>
     </section>

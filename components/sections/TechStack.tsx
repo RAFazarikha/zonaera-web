@@ -1,22 +1,19 @@
-import * as React from "react";
-import { Badge } from "@/components/ui/badge";
-
-const TECH_CATEGORIES = [
+const BENEFITS = [
   {
-    category: "Frontend & UI",
-    items: ["Next.js", "React 19", "Tailwind CSS", "Figma", "TypeScript"],
+    title: "Nyaman dibuka di ponsel",
+    description: "Tampilan menyesuaikan layar HP, tablet, dan laptop, karena banyak pelanggan datang dari ponsel.",
   },
   {
-    category: "Backend & Core",
-    items: ["Node.js", "Laravel", "REST APIs", "Prisma ORM"],
+    title: "Data tersimpan terstruktur",
+    description: "Pada sistem atau aplikasi, data usaha disimpan di database, bukan tercecer di chat dan catatan terpisah.",
   },
   {
-    category: "Data & Storage",
-    items: ["MySQL", "Supabase", "PostgreSQL", "Redis"],
+    title: "Bisa dikembangkan bertahap",
+    description: "Mulai dari kebutuhan paling penting dulu, fitur lain menyusul saat usaha bertambah besar.",
   },
   {
-    category: "DevOps & Cloud",
-    items: ["Docker", "Nginx", "Oracle Cloud", "GitHub Actions"],
+    title: "Teknologi yang umum dipakai",
+    description: "Perawatan tidak bergantung pada alat khusus yang hanya dipahami pembuatnya.",
   },
 ];
 
@@ -25,37 +22,22 @@ export function TechStack() {
     <section className="container mx-auto px-6 max-w-360">
       <div className="flex flex-col lg:flex-row gap-12 lg:gap-24">
         <div className="lg:w-1/3">
-          <span className="inline-block font-sans text-xs font-bold tracking-[0.1em] uppercase text-primary mb-4">
-            Teknologi
-          </span>
           <h2 className="font-serif text-4xl font-medium leading-[1.1] tracking-tight text-foreground mb-6">
-            Teknologi yang <br className="hidden lg:block" /> Teruji.
+            Manfaatnya untuk bisnis Anda.
           </h2>
           <p className="font-sans text-muted-foreground text-sm leading-relaxed">
-            Pilihan teknologi kami mengutamakan performa, keamanan, dan kemudahan perawatan jangka panjang.
+            Kami memakai Next.js, React, Node.js, Laravel, PostgreSQL, MySQL, dan Docker. Pilihan disesuaikan dengan kebutuhan proyek.
           </p>
         </div>
 
-        <div className="lg:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-12">
-          {TECH_CATEGORIES.map((group, idx) => (
-            <div key={idx}>
-              <h3 className="font-serif text-xl font-medium mb-6 text-foreground border-b border-border/50 pb-4">
-                {group.category}
-              </h3>
-              <div className="flex flex-wrap gap-2">
-                {group.items.map((tech) => (
-                  <Badge
-                    key={tech}
-                    variant="secondary"
-                    className="font-sans font-normal text-xs px-3 py-1 bg-secondary text-secondary-foreground hover:bg-secondary transition-colors"
-                  >
-                    {tech}
-                  </Badge>
-                ))}
-              </div>
-            </div>
+        <ul className="lg:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-10">
+          {BENEFITS.map((b) => (
+            <li key={b.title} className="border-t border-border pt-5">
+              <h3 className="font-serif text-xl font-medium mb-3 text-foreground">{b.title}</h3>
+              <p className="font-sans text-sm text-muted-foreground leading-relaxed">{b.description}</p>
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
     </section>
   );

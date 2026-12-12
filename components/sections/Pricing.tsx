@@ -10,9 +10,6 @@ export function Pricing({ segment }: { segment: Segment }) {
   return (
     <section id="pricing" className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 scroll-mt-32">
       <div className="text-center mb-12 md:mb-20 flex flex-col items-center">
-        <span className="inline-block font-sans text-xs font-bold tracking-[0.1em] uppercase text-primary mb-4">
-          Harga
-        </span>
         <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-[48px] font-medium leading-[1.1] tracking-tight text-foreground">
           Pilih Paket yang Tepat untuk Anda
         </h2>
