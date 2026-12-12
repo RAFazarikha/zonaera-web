@@ -1,5 +1,4 @@
 import * as React from "react";
-import { Card, CardContent } from "@/components/ui/card";
 import { ShieldCheck, Layers, Clock } from "lucide-react";
 
 const ADVANTAGES = [
@@ -8,21 +7,18 @@ const ADVANTAGES = [
     title: "Kode Rapi & Arsitektur Modern",
     description: "Arsitektur modern Next.js/Laravel, teruji, dan mudah di-maintain untuk jangka panjang.",
     icon: Layers,
-    imageClass: "bg-gradient-to-br from-stone-200 to-stone-300 dark:from-stone-800 dark:to-stone-900",
   },
   {
     id: "tech",
     title: "Paham Bisnis dan Akademik",
     description: "Pengalaman membangun sistem untuk perusahaan, ditambah pemahaman kebutuhan tugas dan skripsi.",
     icon: ShieldCheck,
-    imageClass: "bg-gradient-to-tr from-primary/10 to-stone-200 dark:from-primary/20 dark:to-stone-800",
   },
   {
     id: "strategy",
     title: "Kerahasiaan & Komitmen Jadwal",
     description: "Data Anda dijaga kerahasiaannya dan jadwal mengikuti tenggat yang disepakati di awal.",
     icon: Clock,
-    imageClass: "bg-gradient-to-bl from-stone-300 to-stone-100 dark:from-stone-700 dark:to-stone-900",
   },
 ];
 
@@ -46,35 +42,22 @@ export function WhyUs() {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-6 lg:gap-8">
+      <ul className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
         {ADVANTAGES.map((item) => {
           const Icon = item.icon;
           return (
-            <Card
-              key={item.id}
-              className="bg-card border-border/40 rounded-3xl sm:rounded-[32px] squircle overflow-hidden shadow-none hover:shadow-[0_8px_30px_rgba(17,17,17,0.04)] transition-all duration-300 group"
-            >
-              <CardContent className="p-4 sm:p-6 flex flex-col gap-6">
-                <div className={`w-full aspect-square rounded-[24px] overflow-hidden relative ${item.imageClass}`}>
-                  <div className="absolute inset-0 bg-foreground/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-                  <div className="absolute inset-0 flex items-center justify-center text-primary/20 transition-transform duration-500 group-hover:scale-110">
-                    <Icon className="w-24 h-24 sm:w-32 sm:h-32" strokeWidth={1} />
-                  </div>
-                </div>
-
-                <div className="px-2">
-                  <h3 className="font-serif text-xl sm:text-2xl font-medium mb-3 text-foreground">
-                    {item.title}
-                  </h3>
-                  <p className="font-sans text-muted-foreground leading-relaxed text-sm">
-                    {item.description}
-                  </p>
-                </div>
-              </CardContent>
-            </Card>
+            <li key={item.id} className="border-t border-border pt-6">
+              <Icon className="w-6 h-6 mb-4 text-primary" strokeWidth={1.5} />
+              <h3 className="font-serif text-xl sm:text-2xl font-medium mb-3 text-foreground">
+                {item.title}
+              </h3>
+              <p className="font-sans text-muted-foreground leading-relaxed text-sm">
+                {item.description}
+              </p>
+            </li>
           );
         })}
-      </div>
+      </ul>
     </section>
   );
 }

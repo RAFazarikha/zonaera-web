@@ -6,7 +6,6 @@ import { usePathname } from "next/navigation";
 import {
   Briefcase,
   GraduationCap,
-  Grid2X2,
   FileText,
   Mail,
   MessageCircle,
@@ -20,7 +19,6 @@ import { DEFAULT_WA_URL } from "@/lib/constants";
 const NAV_LINKS = [
   { label: "BISNIS", href: "/bisnis", icon: Briefcase },
   { label: "AKADEMIK", href: "/akademik", icon: GraduationCap },
-  { label: "PORTOFOLIO", href: "/bisnis#portfolio", icon: Grid2X2 },
   { label: "BRIEF", href: "/brief", icon: FileText },
   { label: "KONTAK", href: "/#contact", icon: Mail },
 ];
@@ -31,28 +29,28 @@ export function Navbar() {
     <header
       className="fixed z-50 left-1/2 -translate-x-1/2 transition-all duration-300
                  bottom-5 md:bottom-auto md:top-6
-                 w-[92%] sm:w-[420px] md:w-auto max-w-7xl
+                 w-[calc(100%-1.5rem)] sm:w-[440px] md:w-auto max-w-7xl
                  bg-background/80 backdrop-blur-xl border border-border/50 shadow-[0_8px_32px_rgba(0,0,0,0.08)]
-                 dark:shadow-[0_8px_32px_rgba(255,255,255,0.04)] rounded-full px-4 py-3 md:py-2
-                 flex items-center justify-between md:justify-center gap-2 md:gap-8"
+                 dark:shadow-[0_8px_32px_rgba(255,255,255,0.04)] rounded-full px-3 sm:px-4 py-3 md:py-2
+                 flex items-center justify-between md:justify-center gap-1 sm:gap-2 md:gap-8"
     >
       <Link href="/" className="flex items-center gap-2 shrink-0 group" aria-label="ZONAERA — Beranda">
         <div className="w-8 h-8 rounded-full bg-background text-foreground flex items-center justify-center font-bold font-serif text-xl group-hover:scale-105 transition-transform">
-          <ZonaeraLogo />
+          <ZonaeraLogo className="size-full" />
         </div>
         <span className="hidden lg:flex w-24 bg-none text-foreground items-center justify-center font-bold font-serif text-xl">
           <ZonaeraNama />
         </span>
       </Link>
 
-      <nav className="flex items-center justify-center gap-1 sm:gap-2" aria-label="Navigasi utama">
+      <nav className="flex items-center justify-center gap-0 sm:gap-2" aria-label="Navigasi utama">
         {NAV_LINKS.map((link) => {
           const Icon = link.icon;
           return (
             <Link
               key={link.label}
               href={link.href}
-              className="group relative inline-flex items-center justify-center gap-2 p-2.5 sm:p-2 md:px-4 md:py-2 rounded-full hover:bg-foreground/5 aria-[current=page]:bg-foreground/10 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+              className="group relative inline-flex items-center justify-center gap-2 p-2 md:px-4 md:py-2 rounded-full hover:bg-foreground/5 aria-[current=page]:bg-foreground/10 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
               aria-label={link.label}
               aria-current={pathname === link.href ? "page" : undefined}
             >
@@ -72,7 +70,7 @@ export function Navbar() {
           href={DEFAULT_WA_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center gap-2 rounded-full bg-brand text-primary-foreground hover:bg-brand/90 px-3.5 md:px-4 lg:px-6 h-10 transition-colors shadow-sm"
+          className="flex items-center gap-2 rounded-full bg-brand text-primary-foreground hover:bg-brand/90 px-2.5 sm:px-3.5 md:px-4 lg:px-6 h-10 transition-colors shadow-sm"
           aria-label="Konsultasi WhatsApp"
         >
           <MessageCircle className="w-4 h-4 shrink-0" />

@@ -1,5 +1,5 @@
 import * as React from "react";
-import { GraduationCap, Briefcase } from "lucide-react";
+import { GraduationCap, LayoutDashboard, Globe, Bot, Bug, Presentation } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 
@@ -18,21 +18,21 @@ const SERVICES_DATA: {
     category: "bisnis",
     title: "Pembuatan ERP & Sistem Manajemen",
     description: "Sistem inventaris, payroll, dan dashboard operasional yang dibangun khusus sesuai alur kerja bisnis Anda.",
-    icon: Briefcase,
+    icon: LayoutDashboard,
   },
   {
     id: "landing",
     category: "bisnis",
     title: "Company Profile & Landing Page",
     description: "Desain modern, SEO dasar, dan performa cepat agar pengunjung menjadi pelanggan.",
-    icon: Briefcase,
+    icon: Globe,
   },
   {
     id: "ai",
     category: "bisnis",
     title: "Bot WhatsApp & Otomasi AI",
     description: "Bot untuk membalas dan meneruskan pesan pelanggan, integrasi LLM, dan koneksi ke API internal agar operasional lebih cepat.",
-    icon: Briefcase,
+    icon: Bot,
   },
   // Akademik & Mahasiswa
   {
@@ -47,14 +47,14 @@ const SERVICES_DATA: {
     category: "akademik",
     title: "Bantuan Debugging & Review Kode",
     description: "Kita telusuri bug, refactoring, migrasi database, dan performa bersama, dengan penjelasan agar Anda paham perbaikannya.",
-    icon: GraduationCap,
+    icon: Bug,
   },
   {
     id: "konsultasi",
     category: "akademik",
     title: "Bimbingan Project Web",
     description: "Untuk tugas kuliah dan mini project: penjelasan logika program, rancangan database, serta persiapan presentasi dan demo.",
-    icon: GraduationCap,
+    icon: Presentation,
   },
 ];
 

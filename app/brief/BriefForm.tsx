@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 
-import { useActionState, useState } from "react";
+import { startTransition, useActionState, useState } from "react";
 import { MessageCircle } from "lucide-react";
 import { submitBrief, type BriefState } from "./actions";
 import { PLANS, type Segment } from "@/lib/plans";
@@ -39,7 +39,16 @@ export function BriefForm({ segmen, paket }: { segmen: Segment; paket: string })
   }
 
   return (
-    <form action={action} className="flex flex-col gap-5">
+    <form
+      action={action}
+      // React 19 mengosongkan form setelah `action`; submit manual agar isian tetap ada saat validasi gagal.
+      onSubmit={(e) => {
+        e.preventDefault();
+        const data = new FormData(e.currentTarget);
+        startTransition(() => action(data));
+      }}
+      className="flex flex-col gap-5"
+    >
       <input type="hidden" name="ts" value={ts} />
       {/* Honeypot: disembunyikan dari pengguna, bot biasanya mengisi */}
       <div aria-hidden="true" className="absolute -left-[9999px]">

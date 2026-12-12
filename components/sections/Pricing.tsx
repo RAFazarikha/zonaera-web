@@ -32,8 +32,11 @@ export function Pricing({ segment }: { segment: Segment }) {
                   {plan.name}
                 </h3>
                 <div className="flex flex-wrap items-baseline gap-1 mb-4">
-                  <span className="font-serif text-3xl sm:text-4xl md:text-5xl font-medium">
-                    {plan.price}
+                  {plan.price.startsWith("Mulai dari ") && (
+                    <span className="basis-full font-sans text-sm opacity-60 font-medium">Mulai dari</span>
+                  )}
+                  <span className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium whitespace-nowrap">
+                    {plan.price.replace("Mulai dari ", "")}
                   </span>
                   <span className="font-sans text-sm opacity-60 font-medium">
                     {plan.period}

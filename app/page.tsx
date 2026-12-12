@@ -1,6 +1,7 @@
 import { pageMetadata } from "@/lib/seo";
 import { Hero } from "@/components/sections/Hero";
 import { WhyUs } from "@/components/sections/WhyUs";
+import { Portfolio } from "@/components/sections/Portfolio";
 import { Process } from "@/components/sections/Process";
 import { TechStack } from "@/components/sections/TechStack";
 import { FAQ } from "@/components/sections/FAQ";
@@ -19,6 +20,7 @@ export default function Home() {
       <Hero />
       <div className="flex flex-col gap-32 md:gap-40 pb-32 md:pb-40">
         <WhyUs />
+        <Portfolio />
         <Process />
         <TechStack />
         <FAQ page="home" />
